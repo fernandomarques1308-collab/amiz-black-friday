@@ -417,6 +417,7 @@ a{color:#E8C77A}a:hover{color:#F5EFE6}
     pc.textContent=m?'Peça '+m[0]:'';pc.style.display=m?'':'none';
     var tx=decodeURIComponent((q.match(/text=([^&]*)/)||[])[1]||'');
     bs.forEach(function(b){var t=tx.replace('Olá, Amiz!','Olá, '+b.getAttribute('data-nome')+'!');b.href='https://wa.me/'+b.getAttribute('data-n')+(t?'?text='+encodeURIComponent(t):'')});
+    var p=Math.random()<.5;bs[0].parentNode.insertBefore(bs[p?1:0],bs[p?0:1]);
     vd.classList.add('on');
   });
   vd.querySelector('.x').onclick=close;
