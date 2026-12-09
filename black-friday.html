@@ -401,8 +401,8 @@ a{color:#E8C77A}a:hover{color:#F5EFE6}
 <button class="x" aria-label="Fechar">×</button>
 <h3>Com quem quer falar?</h3>
 <p class="pc"></p>
-<a target="_blank" rel="noopener" data-n="5531986718892">Vendedora Gi <small>(31) 98671-8892</small></a>
-<a target="_blank" rel="noopener" data-n="5531992728584">Vendedora Rafa <small>(31) 99272-8584</small></a>
+<a target="_blank" rel="noopener" data-n="5531986718892" data-nome="Gi">Vendedora Gi <small>(31) 98671-8892</small></a>
+<a target="_blank" rel="noopener" data-n="5531992728584" data-nome="Rafa">Vendedora Rafa <small>(31) 99272-8584</small></a>
 </div>
 </div>
 <script>
@@ -415,7 +415,8 @@ a{color:#E8C77A}a:hover{color:#F5EFE6}
     e.preventDefault();
     var q=a.href.split('?')[1]||'',m=decodeURIComponent((q.match(/text=([^&]*)/)||[])[1]||'').match(/Nº \d{3}/);
     pc.textContent=m?'Peça '+m[0]:'';pc.style.display=m?'':'none';
-    bs.forEach(function(b){b.href='https://wa.me/'+b.getAttribute('data-n')+(q?'?'+q:'')});
+    var tx=decodeURIComponent((q.match(/text=([^&]*)/)||[])[1]||'');
+    bs.forEach(function(b){var t=tx.replace('Olá, Amiz!','Olá, '+b.getAttribute('data-nome')+'!');b.href='https://wa.me/'+b.getAttribute('data-n')+(t?'?text='+encodeURIComponent(t):'')});
     vd.classList.add('on');
   });
   vd.querySelector('.x').onclick=close;
