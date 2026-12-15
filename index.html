@@ -305,9 +305,10 @@ section{position:relative}
 .sac h2 em{font-family:'Great Vibes', cursive;font-style:normal;font-weight:400;color:var(--ouro);font-size:1.3em;white-space:nowrap}
 .sac-txt p:not(.eyebrow){margin:0 0 14px;font-size:17px;color:var(--marrom2);max-width:520px}
 .sac-txt .ctas{margin-top:26px}
-.sac-foto{margin:0;position:relative;border-radius:16px;overflow:hidden;aspect-ratio:4/3;box-shadow:0 30px 60px -20px rgba(0,0,0,.6);outline:1px solid rgba(212,180,122,.35);outline-offset:8px;transform:rotate(1.2deg)}
-.sac-foto img{width:100%;height:100%;object-fit:cover}
-@media(max-width:860px){.sac .wrap{grid-template-columns:1fr;gap:38px;text-align:center}.sac-ic{margin:0 auto 14px}.sac-txt p:not(.eyebrow){margin-left:auto;margin-right:auto}.sac-txt .ctas{justify-content:center}.sac-txt .ctas .btn{flex:1 1 220px}.sac-foto{order:-1;transform:none;max-width:520px;margin:0 auto;width:100%}}
+.sac-foto{margin:0;position:relative;display:flex;justify-content:center}
+.sac-foto::before{content:"";position:absolute;left:50%;top:52%;width:80%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle,rgba(212,180,122,.28),rgba(212,180,122,0) 68%);pointer-events:none}
+.sac-foto img{position:relative;width:auto;max-width:100%;max-height:600px;height:auto;filter:drop-shadow(0 24px 30px rgba(0,0,0,.45))}
+@media(max-width:860px){.sac .wrap{grid-template-columns:1fr;gap:38px;text-align:center}.sac-ic{margin:0 auto 14px}.sac-txt p:not(.eyebrow){margin-left:auto;margin-right:auto}.sac-txt .ctas{justify-content:center}.sac-txt .ctas .btn{flex:1 1 220px}.sac-foto{order:-1;transform:none;max-width:520px;margin:0 auto;width:100%}.sac-foto img{max-height:440px}}
 /* bolas penduradas */
 .bolas{position:absolute;top:0;right:3%;z-index:3;pointer-events:none;width:170px;height:auto}
 .bolas .b{transform-origin:50% 0;animation:balanca 5s ease-in-out infinite}
@@ -527,7 +528,7 @@ section{position:relative}
 <p>Neste Natal, garanta a sua. Escolha o presente nas vitrines e deixe a sacola Amiz brilhar entre os presentes.</p>
 <div class="ctas"><a class="btn btn-main" href="#vitrines">Escolher meu presente</a></div>
 </div>
-<figure class="sac-foto"><img src="img/10anos/sacola-amiz.jpg" alt="Izabella e Amanda segurando sacolas da Amiz ao lado da árvore de Natal" loading="lazy"></figure>
+<figure class="sac-foto"><img src="img/10anos/arvore-sacolas.webp" width="720" height="1080" alt="Árvore de Natal decorada com sacolas da Amiz e presentes embaixo" loading="lazy"></figure>
 </div>
 </section>
 
