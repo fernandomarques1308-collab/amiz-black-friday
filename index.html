@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Amiz 10 Anos · Coquetel dia 10/12 a partir das 17h</title>
-<meta name="description" content="A Amiz Acessórios completa 10 anos e convida você para um coquetel na loja, quinta-feira, 10/12, a partir das 17h. R. do Comércio, 245 – São João Batista, Santa Luzia – MG.">
+<title>Natal Amiz · Presentes da Coleção 10 Anos</title>
+<meta name="description" content="Presentes de Natal da Coleção Amiz 10 Anos, separados por faixa de preço: até R$ 29,99, de R$ 30 a R$ 49,99, de R$ 50 a R$ 79,99 e acima de R$ 80. Amiz Acessórios, Santa Luzia – MG.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Amiz 10 Anos · Vem brindar com a gente!">
-<meta property="og:description" content="Coquetel na loja: quinta-feira, 10/12, a partir das 17h. Santa Luzia – MG.">
+<meta property="og:title" content="Natal Amiz · Presentes que brilham">
+<meta property="og:description" content="Vitrines de Natal por faixa de preço com as peças da Coleção 10 Anos.">
 <meta property="og:image" content="https://amiz-10anos.vercel.app/img/10anos/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;family=Great+Vibes&amp;family=Montserrat:wght@400;500;600;700&amp;display=swap">
 <style>
-:root{--creme:#F5EBDF;--creme2:#EFE2D1;--papel:#FBF6F0;--marrom:#5A3A26;--marrom2:#7A5A44;--ouro:#B08A4E;--ouro2:#C9A66B;--rosa:#B5708F;--linha:#E2D2BD}
+:root{--creme:#F5EBDF;--creme2:#EFE2D1;--papel:#FBF6F0;--marrom:#5A3A26;--marrom2:#7A5A44;--ouro:#B08A4E;--ouro2:#C9A66B;--rosa:#B5708F;--linha:#E2D2BD;--verde:#22403A;--verde2:#2E5249;--vinho:#7A2E38}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--creme);color:var(--marrom);font:400 16px/1.65 Montserrat, Arial, sans-serif;-webkit-font-smoothing:antialiased}
@@ -178,89 +178,163 @@ footer .links a{font:600 12px/1 Montserrat, Arial, sans-serif;letter-spacing:.1e
 footer .links a:hover{color:var(--ouro)}
 footer p{margin:0;font-size:12px;color:#9A8370}
 footer p a{color:#9A8370}
+
+/* natal */
+.fita{background:var(--verde);color:#E9DCC6;text-align:center;font:600 10.5px/1.4 Montserrat, Arial, sans-serif;letter-spacing:.26em;text-transform:uppercase;padding:9px 14px}
+.fita span{color:var(--ouro2)}.fita em{font-style:normal}@media(max-width:480px){.fita em{display:none}}
+.st{position:absolute;pointer-events:none;width:14px;height:14px;opacity:.75;z-index:1}
+.ramo{position:absolute;pointer-events:none;z-index:3;height:auto}
+.hero .ramo{left:-34px;top:-22px;width:210px;transform:rotate(-8deg)}
+.hero .s1{left:47%;top:60px;width:12px}.hero .s2{left:6%;top:36px;width:9px;opacity:.5}.hero .s3{right:5%;bottom:70px;width:16px}.hero .s4{left:41%;bottom:90px;width:8px;opacity:.5}
+.wave.a{background:#EFE3D2}.wave.b{background:radial-gradient(circle at 40% 60%,rgba(46,82,73,.10),rgba(46,82,73,0) 70%),#F1E4D3}
+.faixas{display:grid;grid-template-columns:repeat(2,minmax(0,max-content));gap:10px;margin:26px 0 6px}
+.faixas a{display:flex;align-items:center;gap:10px;padding:12px 18px 12px 14px;border:1px solid var(--ouro2);border-radius:6px 999px 999px 6px;background:var(--papel);text-decoration:none;color:var(--marrom);font:600 12px/1.2 Montserrat, Arial, sans-serif;letter-spacing:.06em;transition:background .2s,border-color .2s}
+.faixas a::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--vinho);box-shadow:0 0 0 3px rgba(122,46,56,.14);flex:none}
+.faixas a:hover{background:#fff;border-color:var(--ouro)}
+.faixas a b{font-weight:700}
+.hero-img .badge b{font-size:46px}
+.badge i{display:block;width:44px;height:1px;margin:6px 0;background:var(--ouro2)}
+.vit{background:var(--papel);border-top:1px solid var(--linha);position:relative}
+.vit .wrap{padding-top:84px;padding-bottom:84px}
+.vt{scroll-margin-top:100px}
+.vt+.vt{margin-top:52px}
+.vt-head{display:flex;align-items:center;gap:12px;padding-bottom:14px;margin-bottom:22px;border-bottom:1px solid var(--linha)}
+.vt-head .tg{flex:none}
+.vt-head h3{margin:0;font-weight:400;line-height:1;flex:1}
+.vt-head h3 .script{font-size:36px;color:var(--ouro)}
+.vt-head h3 .serif{font:500 30px/1 'Cormorant Garamond', Georgia, serif;color:var(--marrom);font-variant-numeric:lining-nums}
+.vt-head small{font:600 11px/1 Montserrat, Arial, sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--verde2);white-space:nowrap}
+.shelf{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:20px}
+.vazio{margin:0;padding:34px 20px;text-align:center;border:1px dashed var(--ouro2);border-radius:14px;color:var(--marrom2);font:italic 500 20px/1.3 'Cormorant Garamond', Georgia, serif;background:rgba(245,235,223,.5)}
+.vit .pc .pr,.col .pc .pr{color:var(--marrom);font-weight:600}
+.col{background:var(--creme)}
+.chips,.chips a{background:var(--creme)}
+.chips a:hover{background:var(--papel)}
+.convite{position:relative;overflow:hidden}
+.convite .orn{display:block;margin:0 auto 18px;width:150px;height:auto}
+.det{background:var(--verde)}
+.det .ramo{right:-30px;top:-10px;width:240px;transform:scaleX(-1) rotate(-6deg);opacity:.55}
+.det .card{border-color:rgba(201,166,107,.4)}
+.det .card p small a{color:#E9DCC6}
+@media(max-width:860px){
+  .faixas{grid-template-columns:repeat(2,minmax(0,1fr));max-width:420px;margin-left:auto;margin-right:auto}
+  .faixas a{justify-content:center;padding:12px 10px;font-size:11px;letter-spacing:.02em}
+  .hero .ramo{left:-26px;top:-18px;width:150px}
+  .hero .s1{left:auto;right:8%;top:auto;bottom:40px}
+}
+@media(max-width:560px){
+  .fita{font-size:9.5px;letter-spacing:.16em}
+  .shelf{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px;margin:0 -24px;padding:0 24px 10px;scrollbar-width:none}
+  .shelf::-webkit-scrollbar{display:none}
+  .shelf .pc{flex:0 0 46%;scroll-snap-align:start}
+  .vt-head h3 .script{font-size:28px}.vt-head h3 .serif{font-size:22px}.vt-head{gap:8px}.vt-head .tg{width:24px;height:24px}
+  .vt-head{flex-wrap:wrap;row-gap:4px}.vt-head h3 .serif{white-space:nowrap}.vt-head small{flex-basis:100%;padding-left:32px;font-size:9px;letter-spacing:.12em}
+}
 </style>
 <script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};</script>
 <script defer src="/_vercel/insights/script.js"></script>
 </head>
 <body>
 
+<div class="fita">Natal Amiz <span>·</span> Coleção 10 anos<em> <span>·</span> Presentes que brilham</em></div>
 <header>
 <div class="wrap hd">
 <a href="#topo" aria-label="Amiz 10 Anos, voltar ao topo"><img src="img/10anos/logo-10anos.png" alt="Amiz 10 Anos"></a>
 <nav aria-label="Seções">
-<a href="#convite">O convite</a>
+<a href="#vitrines">Vitrines</a>
 <a href="#colecao">Coleção</a>
 <a href="#fotos">Fotos</a>
-<a href="#detalhes">Data e local</a>
+<a href="#loja">A loja</a>
 </nav>
-<a class="btn btn-main" href="https://wa.me/5531986718892?text=Ol%C3%A1%2C%20Amiz%21%20Quero%20confirmar%20minha%20presen%C3%A7a%20no%20coquetel%20de%2010%20anos%2C%20dia%2010%2F12%20%C3%A0s%2017h." target="_blank" rel="noopener">Confirmar presença</a>
+<a class="btn btn-main" href="https://wa.me/5531986718892?text=Ol%C3%A1%2C%20Amiz%21%20Quero%20ajuda%20para%20escolher%20um%20presente%20de%20Natal." target="_blank" rel="noopener">Falar no WhatsApp</a>
 </div>
 </header>
 
 <main id="topo">
 <section class="hero">
 <div class="wave a"></div><div class="wave b"></div>
+<svg class="st s1" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0l2.4 9.6L24 12l-9.6 2.4L12 24l-2.4-9.6L0 12l9.6-2.4z" fill="#C9A66B"/></svg><svg class="st s2" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0l2.4 9.6L24 12l-9.6 2.4L12 24l-2.4-9.6L0 12l9.6-2.4z" fill="#C9A66B"/></svg><svg class="st s3" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0l2.4 9.6L24 12l-9.6 2.4L12 24l-2.4-9.6L0 12l9.6-2.4z" fill="#C9A66B"/></svg><svg class="st s4" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0l2.4 9.6L24 12l-9.6 2.4L12 24l-2.4-9.6L0 12l9.6-2.4z" fill="#C9A66B"/></svg>
 <div class="wrap">
 <div class="hero-txt">
-<p class="eyebrow">Coquetel · Amiz 10 anos</p>
-<h1 class="script">Você está <span>convidada</span></h1>
-<div class="dt">
-<div>
-<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#5A3A26" stroke-width="1.5" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M7 14h3M14 14h3M7 17.5h3"/></svg>
-<span><small>Quinta-feira</small><b>10/12</b></span>
-</div>
-<span class="sep" aria-hidden="true"></span>
-<div>
-<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#5A3A26" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
-<span><small>A partir das</small><b>17h</b></span>
-</div>
-</div>
-<p class="lead">A Amiz está fazendo 10 anos e queremos comemorar com quem fez parte dessa história: você! Venha brindar com a gente num coquetel especial na loja.</p>
+<p class="eyebrow">Natal Amiz · Coleção 10 anos</p>
+<h1 class="script">Presentes que <span>brilham</span></h1>
+<nav class="faixas" aria-label="Vitrines por faixa de preço">
+<a href="#v1">Até <b>R$ 29,99</b></a>
+<a href="#v2"><b>R$ 30</b> a <b>49,99</b></a>
+<a href="#v3"><b>R$ 50</b> a <b>79,99</b></a>
+<a href="#v4">Acima de <b>R$ 80</b></a>
+</nav>
+<p class="lead">Neste Natal, presenteie quem você ama com as peças da Coleção 10 Anos. Separamos vitrines por faixa de preço para facilitar a sua escolha.</p>
 <div class="ctas">
-<a class="btn btn-main" href="https://wa.me/5531986718892?text=Ol%C3%A1%2C%20Amiz%21%20Quero%20confirmar%20minha%20presen%C3%A7a%20no%20coquetel%20de%2010%20anos%2C%20dia%2010%2F12%20%C3%A0s%2017h." target="_blank" rel="noopener">Confirmar presença</a>
-<a class="btn btn-line" href="#colecao">Ver a coleção</a>
+<a class="btn btn-main" href="#vitrines">Ver as vitrines</a>
+<a class="btn btn-line" href="https://wa.me/5531986718892?text=Ol%C3%A1%2C%20Amiz%21%20Quero%20ajuda%20para%20escolher%20um%20presente%20de%20Natal." target="_blank" rel="noopener">Falar no WhatsApp</a>
 </div>
 </div>
 <div class="hero-img">
-<div class="frame"><img src="img/10anos/maos-lustre.jpg" alt="As sócias da Amiz na loja, mostrando as duas mãos abertas: 10 anos" fetchpriority="high"></div>
-<div class="badge" aria-hidden="true"><b>10</b><span>anos</span></div>
+<svg class="ramo" width="220" viewBox="0 0 230 120" fill="none" aria-hidden="true"><path d="M8 96C60 84 120 52 212 18" stroke="#5E7A6C" stroke-width="1.4" stroke-linecap="round"/><path d="M19.8 93.0l9.8 7.8 M19.8 93.0l4.3 -11.8 M23.9 91.8l9.8 7.6 M23.9 91.8l4.1 -11.7 M27.9 90.6l9.8 7.4 M27.9 90.6l3.9 -11.6 M32.0 89.3l9.7 7.2 M32.0 89.3l3.7 -11.5 M36.2 88.0l9.7 7.0 M36.2 88.0l3.5 -11.4 M40.4 86.5l9.6 6.8 M40.4 86.5l3.4 -11.3 M44.6 85.1l9.6 6.7 M44.6 85.1l3.2 -11.2 M48.9 83.5l9.5 6.5 M48.9 83.5l3.1 -11.1 M53.2 81.9l9.4 6.4 M53.2 81.9l3.0 -11.0 M57.6 80.3l9.4 6.2 M57.6 80.3l2.9 -10.9 M62.1 78.6l9.3 6.1 M62.1 78.6l2.8 -10.8 M66.6 76.8l9.2 6.0 M66.6 76.8l2.7 -10.6 M71.1 75.0l9.1 5.8 M71.1 75.0l2.6 -10.5 M75.8 73.2l9.0 5.7 M75.8 73.2l2.5 -10.4 M80.5 71.2l8.9 5.6 M80.5 71.2l2.4 -10.2 M85.2 69.3l8.8 5.5 M85.2 69.3l2.4 -10.1 M90.1 67.3l8.7 5.4 M90.1 67.3l2.3 -10.0 M95.0 65.2l8.6 5.3 M95.0 65.2l2.3 -9.8 M100.0 63.2l8.4 5.2 M100.0 63.2l2.2 -9.7 M105.1 61.0l8.3 5.1 M105.1 61.0l2.2 -9.5 M110.2 58.9l8.2 5.1 M110.2 58.9l2.1 -9.4 M115.4 56.7l8.1 5.0 M115.4 56.7l2.1 -9.3 M120.7 54.5l8.0 4.9 M120.7 54.5l2.1 -9.1 M126.1 52.2l7.8 4.8 M126.1 52.2l2.0 -9.0 M131.6 49.9l7.7 4.8 M131.6 49.9l2.0 -8.8 M137.2 47.6l7.6 4.7 M137.2 47.6l2.0 -8.7 M142.9 45.2l7.4 4.6 M142.9 45.2l2.0 -8.5 M148.6 42.8l7.3 4.6 M148.6 42.8l2.0 -8.4 M154.5 40.4l7.2 4.5 M154.5 40.4l2.0 -8.2 M160.4 38.0l7.0 4.5 M160.4 38.0l1.9 -8.1 M166.5 35.6l6.9 4.4 M166.5 35.6l1.9 -7.9 M172.7 33.1l6.7 4.3 M172.7 33.1l1.9 -7.8 M179.0 30.6l6.6 4.3 M179.0 30.6l1.9 -7.6 M185.3 28.1l6.5 4.2 M185.3 28.1l1.9 -7.5 M191.8 25.6l6.3 4.2 M191.8 25.6l1.9 -7.3 M198.4 23.1l6.2 4.1 M198.4 23.1l1.9 -7.2 M205.2 20.5l6.1 4.1 M205.2 20.5l1.9 -7.0" stroke="#5E7A6C" stroke-width="1" stroke-linecap="round" opacity=".85"/><circle cx="96" cy="78" r="4.2" fill="#7A2E38"/><circle cx="105" cy="84" r="3.6" fill="#8E3A44"/><circle cx="91" cy="87" r="3.2" fill="#7A2E38"/><path d="M150 46l2.2 5.4 5.4 2.2-5.4 2.2-2.2 5.4-2.2-5.4-5.4-2.2 5.4-2.2z" fill="#C9A66B"/></svg>
+<div class="frame"><img src="img/10anos/brinde.jpg" alt="Sócias da Amiz fazendo um brinde com taças na loja" fetchpriority="high"></div>
+<div class="badge" aria-hidden="true"><span>Natal</span><i></i><b>10</b><span>anos</span></div>
 </div>
 </div>
 </section>
 
-<section class="convite" id="convite">
+<!--COLECAO-->
+<section class="vit" id="vitrines">
 <div class="wrap">
-<p class="eyebrow">Com todo o carinho</p>
-<h2>Dez anos de <em>brilho</em>, amizade e muito carinho</h2>
-<p>Cada peça escolhida, cada cliente que virou amiga, cada novidade que chegou na loja: tudo isso fez a Amiz chegar aos 10 anos.</p>
-<p>Para celebrar esse momento, vamos abrir as portas para um coquetel especial. Vai ser uma tarde para brindar, conversar e comemorar juntas. Sua presença vai deixar essa data ainda mais especial.</p>
-<p class="ass script">Com carinho, Amiz<small>10 anos com você</small></p>
+<div class="col-head">
+<p class="eyebrow">Vitrines de Natal</p>
+<h2 class="script">Um presente para cada momento</h2>
+<p class="col-sub">Separamos as peças por faixa de preço para facilitar a sua escolha. Toque na foto para ampliar.</p>
+</div>
+<div class="vt" id="v1">
+<div class="vt-head"><svg class="tg" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#B08A4E" stroke-width="1.3" aria-hidden="true"><path d="M3.5 12.2V4.6c0-.6.5-1.1 1.1-1.1h7.6l8.3 8.3a1.1 1.1 0 0 1 0 1.6l-7.6 7.6a1.1 1.1 0 0 1-1.6 0z"/><circle cx="8" cy="8" r="1.6" fill="#7A2E38" stroke="none"/></svg><h3><span class="script">Presentes</span> <span class="serif">até R$ 29,99</span></h3><small>1 peça</small></div>
+<div class="shelf">
+<article class="pc"><button class="ph" data-fotos="img/colecao/4605.jpg,img/colecao/4606.jpg,img/colecao/4607.jpg" aria-label="Ampliar fotos da peça Nº 17"><img src="img/colecao/4605.jpg" alt="Peça Nº 17 da Coleção 10 Anos" loading="lazy"><span class="more">+2 fotos</span></button><div class="bd"><p class="tp">Colar</p><h3>Nº 17</h3><p class="pr">R$ 29,99</p><a class="cta" href="https://wa.me/5531986718892?text=Ol%C3%A1%2C%20Amiz%21%20Vi%20a%20Cole%C3%A7%C3%A3o%2010%20Anos%20e%20quero%20a%20pe%C3%A7a%20N%C2%BA%2017%0A%0AFoto%3A%20https%3A%2F%2Famiz-10anos.vercel.app%2Fc%2F17.html" target="_blank" rel="noopener">Quero esta peça</a></div></article>
+</div>
+</div>
+<div class="vt" id="v2">
+<div class="vt-head"><svg class="tg" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#B08A4E" stroke-width="1.3" aria-hidden="true"><path d="M3.5 12.2V4.6c0-.6.5-1.1 1.1-1.1h7.6l8.3 8.3a1.1 1.1 0 0 1 0 1.6l-7.6 7.6a1.1 1.1 0 0 1-1.6 0z"/><circle cx="8" cy="8" r="1.6" fill="#7A2E38" stroke="none"/></svg><h3><span class="script">Presentes</span> <span class="serif">de R$ 30 a R$ 49,99</span></h3><small>15 peças</small></div>
+<div class="shelf">
+<article class="pc"><button class="ph" data-fotos="img/colecao/4792.jpg,img/colecao/4793.jpg,img/colecao/4794.jpg" aria-label="Ampliar fotos da peça Nº 12"><img src="img/colecao/4792.jpg" alt="Peça Nº 12 da Coleção 10 Anos" loading="lazy"><span class="more">+2 fotos</span></button><div class="bd"><p class="tp">Conjunto</p><h3>Nº 12</h3><p class="pr">R$ 32,99</p><a class="cta" href="https://wa.me/5531986718892?text=Ol%C3%A1%2C%20Amiz%21%20Vi%20a%20Cole%C3%A7%C3%A3o%2010%20Anos%20e%20quero%20a%20pe%C3%A7a%20N%C2%BA%2012%0A%0AFoto%3A%20https%3A%2F%2Famiz-10anos.vercel.app%2Fc%2F12.html" target="_blank" rel="noopener">Quero esta peça</a></div></article>
+<article class="pc"><button class="ph" data-fotos="img/colecao/4710.jpg,img/colecao/4711.jpg,img/colecao/4712.jpg,img/colecao/4713.jpg,img/colecao/4715.jpg" aria-label="Ampliar fotos da peça Nº 25"><img src="img/colecao/4710.jpg" alt="Peça Nº 25 da Coleção 10 Anos" loading="lazy"><span class="more">+4 fotos</span></button><div class="bd"><p class="tp">Colar</p><h3>Nº 25</h3><p class="pr">R$ 32,99</p><a class="cta" href="https://wa.me/5531986718892?text=Ol%C3%A1%2C%20Amiz%21%20Vi%20a%20Cole%C3%A7%C3%A3o%2010%20Anos%20e%20quero%20a%20pe%C3%A7a%20N%C2%BA%2025%0A%0AFoto%3A%20https%3A%2F%2Famiz-10anos.vercel.app%2Fc%2F25.html" target="_blank" rel="noopener">Quero esta peça</a></div></article>
+<article class="pc"><button class="ph" data-fotos="img/colecao/4722.jpg,img/colecao/4723.jpg,img/colecao/4719.jpg,img/colecao/4720.jpg,img/colecao/4721.jpg" aria-label="Ampliar fotos da peça Nº 26"><img src="img/colecao/4722.jpg" alt="Peça Nº 26 da Coleção 10 Anos" loading="lazy"><span class="more">+4 fotos</span></button><div class="bd"><p class="tp">Colar</p><h3>Nº 26</h3><p class="pr">R$ 32,99</p><a class="cta" href="https://wa.me/5531986718892?text=Ol%C3%A1%2C%20Amiz%21%20Vi%20a%20Cole%C3%A7%C3%A3o%2010%20Anos%20e%20quero%20a%20pe%C3%A7a%20N%C2%BA%2026%0A%0AFoto%3A%20https%3A%2F%2Famiz-10anos.vercel.app%2Fc%2F26.html" target="_blank" rel="noopener">Quero esta peça</a></div></article>
+<article class="pc"><button class="ph" data-fotos="img/colecao/4733.jpg,img/colecao/4734.jpg,img/colecao/4730.jpg,img/colecao/4731.jpg" aria-label="Ampliar fotos da peça Nº 27"><img src="img/colecao/4733.jpg" alt="Peça Nº 27 da Coleção 10 Anos" loading="lazy"><span class="more">+3 fotos</span></button><div class="bd"><p class="tp">Colar</p><h3>Nº 27</h3><p class="pr">R$ 32,99</p><a class="cta" href="https://wa.me/5531986718892?text=Ol%C3%A1%2C%20Amiz%21%20Vi%20a%20Cole%C3%A7%C3%A3o%2010%20Anos%20e%20quero%20a%20pe%C3%A7a%20N%C2%BA%2027%0A%0AFoto%3A%20https%3A%2F%2Famiz-10anos.vercel.app%2Fc%2F27.html" target="_blank" rel="noopener">Quero esta peça</a></div></article>
+<article class="pc"><button class="ph" data-fotos="img/colecao/4741.jpg,img/colecao/4738.jpg,img/colecao/4737.jpg" aria-label="Ampliar fotos da peça Nº 28"><img src="img/colecao/4741.jpg" alt="Peça Nº 28 da Coleção 10 Anos" loading="lazy"><span class="more">+2 fotos</span></button><div class="bd"><p class="tp">Colar</p><h3>Nº 28</h3><p class="pr">R$ 32,99</p><a class="cta" href="https://wa.me/5531986718892?text=Ol%C3%A1%2C%20Amiz%21%20Vi%20a%20Cole%C3%A7%C3%A3o%2010%20Anos%20e%20quero%20a%20pe%C3%A7a%20N%C2%BA%2028%0A%0AFoto%3A%20https%3A%2F%2Famiz-10anos.vercel.app%2Fc%2F28.html" target="_blank" rel="noopener">Quero esta peça</a></div></article>
+<article class="pc"><button class="ph" data-fotos="img/colecao/4745.jpg,img/colecao/4743.jpg" aria-label="Ampliar fotos da peça Nº 29"><img src="img/colecao/4745.jpg" alt="Peça Nº 29 da Coleção 10 Anos" loading="lazy"><span class="more">+1 foto</span></button><div class="bd"><p class="tp">Colar</p><h3>Nº 29</h3><p class="pr">R$ 32,99</p><a class="cta" href="https://wa.me/5531986718892?text=Ol%C3%A1%2C%20Amiz%21%20Vi%20a%20Cole%C3%A7%C3%A3o%2010%20Anos%20e%20quero%20a%20pe%C3%A7a%20N%C2%BA%2029%0A%0AFoto%3A%20https%3A%2F%2Famiz-10anos.vercel.app%2Fc%2F29.html" target="_blank" rel="noopener">Quero esta peça</a></div></article>
+<article class="pc"><button class="ph" data-fotos="img/colecao/4658.jpg,img/colecao/4657.jpg,img/colecao/4654.jpg,img/colecao/4655.jpg" aria-label="Ampliar fotos da peça Nº 01"><img src="img/colecao/4658.jpg" alt="Peça Nº 01 da Coleção 10 Anos" loading="lazy"><span class="more">+3 fotos</span></button><div class="bd"><p class="tp">Conjunto</p><h3>Nº 01</h3><p class="pr">R$ 34,99</p><a class="cta" href="https://wa.me/5531986718892?text=Ol%C3%A1%2C%20Amiz%21%20Vi%20a%20Cole%C3%A7%C3%A3o%2010%20Anos%20e%20quero%20a%20pe%C3%A7a%20N%C2%BA%2001%0A%0AFoto%3A%20https%3A%2F%2Famiz-10anos.vercel.app%2Fc%2F01.html" target="_blank" rel="noopener">Quero esta peça</a></div></article>
+<article class="pc"><button class="ph" data-fotos="img/colecao/4822.jpg,img/colecao/4823.jpg,img/colecao/4824.jpg,img/colecao/4825.jpg,img/colecao/4826.jpg,img/colecao/4820.jpg,img/colecao/4821.jpg" aria-label="Ampliar fotos da peça Nº 15"><img src="img/colecao/4822.jpg" alt="Peça Nº 15 da Coleção 10 Anos" loading="lazy"><span class="more">+6 fotos</span></button><div class="bd"><p class="tp">Conjunto</p><h3>Nº 15</h3><p class="pr">Pulseira R$ 15,99 + brinco R$ 19,99</p><a class="cta" href="https://wa.me/5531986718892?text=Ol%C3%A1%2C%20Amiz%21%20Vi%20a%20Cole%C3%A7%C3%A3o%2010%20Anos%20e%20quero%20a%20pe%C3%A7a%20N%C2%BA%2015%0A%0AFoto%3A%20https%3A%2F%2Famiz-10anos.vercel.app%2Fc%2F15.html" target="_blank" rel="noopener">Quero esta peça</a></div></article>
+<article class="pc"><button class="ph" data-fotos="img/colecao/4763.jpg,img/colecao/4764.jpg,img/colecao/4765.jpg,img/colecao/4766.jpg" aria-label="Ampliar fotos da peça Nº 06"><img src="img/colecao/4763.jpg" alt="Peça Nº 06 da Coleção 10 Anos" loading="lazy"><span class="more">+3 fotos</span></button><div class="bd"><p class="tp">Conjunto</p><h3>Nº 06</h3><p class="pr">R$ 36,99</p><a class="cta" href="https://wa.me/5531986718892?text=Ol%C3%A1%2C%20Amiz%21%20Vi%20a%20Cole%C3%A7%C3%A3o%2010%20Anos%20e%20quero%20a%20pe%C3%A7a%20N%C2%BA%2006%0A%0AFoto%3A%20https%3A%2F%2Famiz-10anos.vercel.app%2Fc%2F06.html" target="_blank" rel="noopener">Quero esta peça</a></div></article>
+<article class="pc"><button class="ph" data-fotos="img/colecao/4773.jpg,img/colecao/4775.jpg,img/colecao/4776.jpg" aria-label="Ampliar fotos da peça Nº 08"><img src="img/colecao/4773.jpg" alt="Peça Nº 08 da Coleção 10 Anos" loading="lazy"><span class="more">+2 fotos</span></button><div class="bd"><p class="tp">Conjunto</p><h3>Nº 08</h3><p class="pr">R$ 36,99</p><a class="cta" href="https://wa.me/5531986718892?text=Ol%C3%A1%2C%20Amiz%21%20Vi%20a%20Cole%C3%A7%C3%A3o%2010%20Anos%20e%20quero%20a%20pe%C3%A7a%20N%C2%BA%2008%0A%0AFoto%3A%20https%3A%2F%2Famiz-10anos.vercel.app%2Fc%2F08.html" target="_blank" rel="noopener">Quero esta peça</a></div></article>
+<article class="pc"><button class="ph" data-fotos="img/colecao/4704.jpg,img/colecao/4705.jpg,img/colecao/4702.jpg,img/colecao/4703.jpg" aria-label="Ampliar fotos da peça Nº 04"><img src="img/colecao/4704.jpg" alt="Peça Nº 04 da Coleção 10 Anos" loading="lazy"><span class="more">+3 fotos</span></button><div class="bd"><p class="tp">Conjunto</p><h3>Nº 04</h3><p class="pr">R$ 39,99</p><a class="cta" href="https://wa.me/5531986718892?text=Ol%C3%A1%2C%20Amiz%21%20Vi%20a%20Cole%C3%A7%C3%A3o%2010%20Anos%20e%20quero%20a%20pe%C3%A7a%20N%C2%BA%2004%0A%0AFoto%3A%20https%3A%2F%2Famiz-10anos.vercel.app%2Fc%2F04.html" target="_blank" rel="noopener">Quero esta peça</a></div></article>
+<article class="pc"><button class="ph" data-fotos="img/colecao/4803.jpg,img/colecao/4804.jpg,img/colecao/4800.jpg,img/colecao/4801.jpg,img/colecao/4802.jpg" aria-label="Ampliar fotos da peça Nº 14"><img src="img/colecao/4803.jpg" alt="Peça Nº 14 da Coleção 10 Anos" loading="lazy"><span class="more">+4 fotos</span></button><div class="bd"><p class="tp">Conjunto</p><h3>Nº 14</h3><p class="pr">R$ 39,99</p><a class="cta" href="https://wa.me/5531986718892?text=Ol%C3%A1%2C%20Amiz%21%20Vi%20a%20Cole%C3%A7%C3%A3o%2010%20Anos%20e%20quero%20a%20pe%C3%A7a%20N%C2%BA%2014%0A%0AFoto%3A%20https%3A%2F%2Famiz-10anos.vercel.app%2Fc%2F14.html" target="_blank" rel="noopener">Quero esta peça</a></div></article>
+<article class="pc"><button class="ph" data-fotos="img/colecao/4767.jpg,img/colecao/4768.jpg,img/colecao/4769.jpg,img/colecao/4770.jpg,img/colecao/4771.jpg" aria-label="Ampliar fotos da peça Nº 07"><img src="img/colecao/4767.jpg" alt="Peça Nº 07 da Coleção 10 Anos" loading="lazy"><span class="more">+4 fotos</span></button><div class="bd"><p class="tp">Conjunto</p><h3>Nº 07</h3><p class="pr">R$ 49,99</p><a class="cta" href="https://wa.me/5531986718892?text=Ol%C3%A1%2C%20Amiz%21%20Vi%20a%20Cole%C3%A7%C3%A3o%2010%20Anos%20e%20quero%20a%20pe%C3%A7a%20N%C2%BA%2007%0A%0AFoto%3A%20https%3A%2F%2Famiz-10anos.vercel.app%2Fc%2F07.html" target="_blank" rel="noopener">Quero esta peça</a></div></article>
+<article class="pc"><button class="ph" data-fotos="img/colecao/4783.jpg,img/colecao/4784.jpg,img/colecao/4781.jpg,img/colecao/4782.jpg" aria-label="Ampliar fotos da peça Nº 10"><img src="img/colecao/4783.jpg" alt="Peça Nº 10 da Coleção 10 Anos" loading="lazy"><span class="more">+3 fotos</span></button><div class="bd"><p class="tp">Conjunto</p><h3>Nº 10</h3><p class="pr">R$ 49,99</p><a class="cta" href="https://wa.me/5531986718892?text=Ol%C3%A1%2C%20Amiz%21%20Vi%20a%20Cole%C3%A7%C3%A3o%2010%20Anos%20e%20quero%20a%20pe%C3%A7a%20N%C2%BA%2010%0A%0AFoto%3A%20https%3A%2F%2Famiz-10anos.vercel.app%2Fc%2F10.html" target="_blank" rel="noopener">Quero esta peça</a></div></article>
+<article class="pc"><button class="ph" data-fotos="img/colecao/4785.jpg,img/colecao/4786.jpg,img/colecao/4788.jpg" aria-label="Ampliar fotos da peça Nº 11"><img src="img/colecao/4785.jpg" alt="Peça Nº 11 da Coleção 10 Anos" loading="lazy"><span class="more">+2 fotos</span></button><div class="bd"><p class="tp">Conjunto</p><h3>Nº 11</h3><p class="pr">R$ 49,99</p><a class="cta" href="https://wa.me/5531986718892?text=Ol%C3%A1%2C%20Amiz%21%20Vi%20a%20Cole%C3%A7%C3%A3o%2010%20Anos%20e%20quero%20a%20pe%C3%A7a%20N%C2%BA%2011%0A%0AFoto%3A%20https%3A%2F%2Famiz-10anos.vercel.app%2Fc%2F11.html" target="_blank" rel="noopener">Quero esta peça</a></div></article>
+</div>
+</div>
+<div class="vt" id="v3">
+<div class="vt-head"><svg class="tg" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#B08A4E" stroke-width="1.3" aria-hidden="true"><path d="M3.5 12.2V4.6c0-.6.5-1.1 1.1-1.1h7.6l8.3 8.3a1.1 1.1 0 0 1 0 1.6l-7.6 7.6a1.1 1.1 0 0 1-1.6 0z"/><circle cx="8" cy="8" r="1.6" fill="#7A2E38" stroke="none"/></svg><h3><span class="script">Presentes</span> <span class="serif">de R$ 50 a R$ 79,99</span></h3><small>5 peças</small></div>
+<div class="shelf">
+<article class="pc"><button class="ph" data-fotos="img/colecao/4795.jpg,img/colecao/4796.jpg,img/colecao/4797.jpg,img/colecao/4798.jpg,img/colecao/4799.jpg" aria-label="Ampliar fotos da peça Nº 13"><img src="img/colecao/4795.jpg" alt="Peça Nº 13 da Coleção 10 Anos" loading="lazy"><span class="more">+4 fotos</span></button><div class="bd"><p class="tp">Conjunto</p><h3>Nº 13</h3><p class="pr">R$ 49,99 + piercing R$ 9,99</p><a class="cta" href="https://wa.me/5531986718892?text=Ol%C3%A1%2C%20Amiz%21%20Vi%20a%20Cole%C3%A7%C3%A3o%2010%20Anos%20e%20quero%20a%20pe%C3%A7a%20N%C2%BA%2013%0A%0AFoto%3A%20https%3A%2F%2Famiz-10anos.vercel.app%2Fc%2F13.html" target="_blank" rel="noopener">Quero esta peça</a></div></article>
+<article class="pc"><button class="ph" data-fotos="img/colecao/4753.jpg,img/colecao/4754.jpg,img/colecao/4755.jpg,img/colecao/4756.jpg" aria-label="Ampliar fotos da peça Nº 05"><img src="img/colecao/4753.jpg" alt="Peça Nº 05 da Coleção 10 Anos" loading="lazy"><span class="more">+3 fotos</span></button><div class="bd"><p class="tp">Conjunto</p><h3>Nº 05</h3><p class="pr">R$ 59,99</p><a class="cta" href="https://wa.me/5531986718892?text=Ol%C3%A1%2C%20Amiz%21%20Vi%20a%20Cole%C3%A7%C3%A3o%2010%20Anos%20e%20quero%20a%20pe%C3%A7a%20N%C2%BA%2005%0A%0AFoto%3A%20https%3A%2F%2Famiz-10anos.vercel.app%2Fc%2F05.html" target="_blank" rel="noopener">Quero esta peça</a></div></article>
+<article class="pc"><button class="ph" data-fotos="img/colecao/4779.jpg,img/colecao/4780.jpg,img/colecao/4777.jpg" aria-label="Ampliar fotos da peça Nº 09"><img src="img/colecao/4779.jpg" alt="Peça Nº 09 da Coleção 10 Anos" loading="lazy"><span class="more">+2 fotos</span></button><div class="bd"><p class="tp">Conjunto</p><h3>Nº 09</h3><p class="pr">R$ 59,99</p><a class="cta" href="https://wa.me/5531986718892?text=Ol%C3%A1%2C%20Amiz%21%20Vi%20a%20Cole%C3%A7%C3%A3o%2010%20Anos%20e%20quero%20a%20pe%C3%A7a%20N%C2%BA%2009%0A%0AFoto%3A%20https%3A%2F%2Famiz-10anos.vercel.app%2Fc%2F09.html" target="_blank" rel="noopener">Quero esta peça</a></div></article>
+<article class="pc"><button class="ph" data-fotos="img/colecao/4692.jpg,img/colecao/4693.jpg,img/colecao/4694.jpg,img/colecao/4695.jpg,img/colecao/4697.jpg" aria-label="Ampliar fotos da peça Nº 03"><img src="img/colecao/4692.jpg" alt="Peça Nº 03 da Coleção 10 Anos" loading="lazy"><span class="more">+4 fotos</span></button><div class="bd"><p class="tp">Conjunto</p><h3>Nº 03</h3><p class="pr">R$ 69,99</p><a class="cta" href="https://wa.me/5531986718892?text=Ol%C3%A1%2C%20Amiz%21%20Vi%20a%20Cole%C3%A7%C3%A3o%2010%20Anos%20e%20quero%20a%20pe%C3%A7a%20N%C2%BA%2003%0A%0AFoto%3A%20https%3A%2F%2Famiz-10anos.vercel.app%2Fc%2F03.html" target="_blank" rel="noopener">Quero esta peça</a></div></article>
+<article class="pc"><button class="ph" data-fotos="img/colecao/4827.jpg,img/colecao/4828.jpg,img/colecao/4829.jpg,img/colecao/4830.jpg" aria-label="Ampliar fotos da peça Nº 16"><img src="img/colecao/4827.jpg" alt="Peça Nº 16 da Coleção 10 Anos" loading="lazy"><span class="more">+3 fotos</span></button><div class="bd"><p class="tp">Conjunto</p><h3>Nº 16</h3><p class="pr">Colar R$ 34,99 + trio de brincos R$ 36,99</p><a class="cta" href="https://wa.me/5531986718892?text=Ol%C3%A1%2C%20Amiz%21%20Vi%20a%20Cole%C3%A7%C3%A3o%2010%20Anos%20e%20quero%20a%20pe%C3%A7a%20N%C2%BA%2016%0A%0AFoto%3A%20https%3A%2F%2Famiz-10anos.vercel.app%2Fc%2F16.html" target="_blank" rel="noopener">Quero esta peça</a></div></article>
+</div>
+</div>
+<div class="vt" id="v4">
+<div class="vt-head"><svg class="tg" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#B08A4E" stroke-width="1.3" aria-hidden="true"><path d="M3.5 12.2V4.6c0-.6.5-1.1 1.1-1.1h7.6l8.3 8.3a1.1 1.1 0 0 1 0 1.6l-7.6 7.6a1.1 1.1 0 0 1-1.6 0z"/><circle cx="8" cy="8" r="1.6" fill="#7A2E38" stroke="none"/></svg><h3><span class="script">Presentes</span> <span class="serif">acima de R$ 80</span></h3><small>1 peça</small></div>
+<div class="shelf">
+<article class="pc"><button class="ph" data-fotos="img/colecao/4687.jpg,img/colecao/4688.jpg,img/colecao/4689.jpg,img/colecao/4690.jpg" aria-label="Ampliar fotos da peça Nº 02"><img src="img/colecao/4687.jpg" alt="Peça Nº 02 da Coleção 10 Anos" loading="lazy"><span class="more">+3 fotos</span></button><div class="bd"><p class="tp">Conjunto</p><h3>Nº 02</h3><p class="pr">R$ 89,99</p><a class="cta" href="https://wa.me/5531986718892?text=Ol%C3%A1%2C%20Amiz%21%20Vi%20a%20Cole%C3%A7%C3%A3o%2010%20Anos%20e%20quero%20a%20pe%C3%A7a%20N%C2%BA%2002%0A%0AFoto%3A%20https%3A%2F%2Famiz-10anos.vercel.app%2Fc%2F02.html" target="_blank" rel="noopener">Quero esta peça</a></div></article>
+</div>
+</div>
 </div>
 </section>
-
-<section class="gal" id="fotos">
-<div class="wrap">
-<div class="gal-head">
-<p class="eyebrow">10 anos de Amiz</p>
-<h2 class="script">Vamos brindar juntas</h2>
-</div>
-<div class="gal-grid">
-<figure class="mid"><img src="img/10anos/brinde.jpg" alt="Sócias da Amiz fazendo um brinde com taças na loja" loading="lazy"></figure>
-<figure><img src="img/10anos/maos-loja.jpg" alt="Sócias da Amiz com as mãos abertas dentro da loja" loading="lazy"></figure>
-</div>
-</div>
-</section>
-
-
-
-
-
-
 
 <section class="col" id="colecao">
 <div class="wrap">
 <div class="col-head">
-<p class="eyebrow">Coleção 10 anos</p>
+<p class="eyebrow">Toda a coleção 10 anos</p>
 <h2 class="script">Peças para brilhar</h2>
 <p class="col-sub">Toque na foto para ver todos os ângulos. Gostou? Clique em <b>Quero esta peça</b> e fale com a gente pelo WhatsApp.</p>
 </div>
@@ -398,31 +472,58 @@ footer p a{color:#9A8370}
 </div>
 </div>
 </section>
+<!--/COLECAO-->
 
-<section class="det" id="detalhes">
+<section class="convite" id="mensagem">
 <div class="wrap">
-<p class="eyebrow" style="text-align:center">É nesta quinta-feira</p>
-<h2 class="script">Te esperamos lá!</h2>
+<svg class="orn" width="150" viewBox="0 0 230 120" fill="none" aria-hidden="true"><path d="M8 96C60 84 120 52 212 18" stroke="#5E7A6C" stroke-width="1.4" stroke-linecap="round"/><path d="M19.8 93.0l9.8 7.8 M19.8 93.0l4.3 -11.8 M23.9 91.8l9.8 7.6 M23.9 91.8l4.1 -11.7 M27.9 90.6l9.8 7.4 M27.9 90.6l3.9 -11.6 M32.0 89.3l9.7 7.2 M32.0 89.3l3.7 -11.5 M36.2 88.0l9.7 7.0 M36.2 88.0l3.5 -11.4 M40.4 86.5l9.6 6.8 M40.4 86.5l3.4 -11.3 M44.6 85.1l9.6 6.7 M44.6 85.1l3.2 -11.2 M48.9 83.5l9.5 6.5 M48.9 83.5l3.1 -11.1 M53.2 81.9l9.4 6.4 M53.2 81.9l3.0 -11.0 M57.6 80.3l9.4 6.2 M57.6 80.3l2.9 -10.9 M62.1 78.6l9.3 6.1 M62.1 78.6l2.8 -10.8 M66.6 76.8l9.2 6.0 M66.6 76.8l2.7 -10.6 M71.1 75.0l9.1 5.8 M71.1 75.0l2.6 -10.5 M75.8 73.2l9.0 5.7 M75.8 73.2l2.5 -10.4 M80.5 71.2l8.9 5.6 M80.5 71.2l2.4 -10.2 M85.2 69.3l8.8 5.5 M85.2 69.3l2.4 -10.1 M90.1 67.3l8.7 5.4 M90.1 67.3l2.3 -10.0 M95.0 65.2l8.6 5.3 M95.0 65.2l2.3 -9.8 M100.0 63.2l8.4 5.2 M100.0 63.2l2.2 -9.7 M105.1 61.0l8.3 5.1 M105.1 61.0l2.2 -9.5 M110.2 58.9l8.2 5.1 M110.2 58.9l2.1 -9.4 M115.4 56.7l8.1 5.0 M115.4 56.7l2.1 -9.3 M120.7 54.5l8.0 4.9 M120.7 54.5l2.1 -9.1 M126.1 52.2l7.8 4.8 M126.1 52.2l2.0 -9.0 M131.6 49.9l7.7 4.8 M131.6 49.9l2.0 -8.8 M137.2 47.6l7.6 4.7 M137.2 47.6l2.0 -8.7 M142.9 45.2l7.4 4.6 M142.9 45.2l2.0 -8.5 M148.6 42.8l7.3 4.6 M148.6 42.8l2.0 -8.4 M154.5 40.4l7.2 4.5 M154.5 40.4l2.0 -8.2 M160.4 38.0l7.0 4.5 M160.4 38.0l1.9 -8.1 M166.5 35.6l6.9 4.4 M166.5 35.6l1.9 -7.9 M172.7 33.1l6.7 4.3 M172.7 33.1l1.9 -7.8 M179.0 30.6l6.6 4.3 M179.0 30.6l1.9 -7.6 M185.3 28.1l6.5 4.2 M185.3 28.1l1.9 -7.5 M191.8 25.6l6.3 4.2 M191.8 25.6l1.9 -7.3 M198.4 23.1l6.2 4.1 M198.4 23.1l1.9 -7.2 M205.2 20.5l6.1 4.1 M205.2 20.5l1.9 -7.0" stroke="#5E7A6C" stroke-width="1" stroke-linecap="round" opacity=".85"/><circle cx="96" cy="78" r="4.2" fill="#7A2E38"/><circle cx="105" cy="84" r="3.6" fill="#8E3A44"/><circle cx="91" cy="87" r="3.2" fill="#7A2E38"/><path d="M150 46l2.2 5.4 5.4 2.2-5.4 2.2-2.2 5.4-2.2-5.4-5.4-2.2 5.4-2.2z" fill="#C9A66B"/></svg>
+<p class="eyebrow">Feliz Natal</p>
+<h2>Dez anos de <em>brilho</em> ao seu lado</h2>
+<p>Obrigada por fazer parte da nossa história. Cada cliente que virou amiga e cada brinde dos nossos 10 anos deixaram este Natal ainda mais especial.</p>
+<p>Que a sua casa se encha de luz, carinho e bons encontros. E que cada presente escolhido aqui leve um pouco desse brilho para quem você ama.</p>
+<p class="ass script">Feliz Natal, Amiz<small>Boas festas · 10 anos com você</small></p>
+</div>
+</section>
+
+<section class="gal" id="fotos">
+<div class="wrap">
+<div class="gal-head">
+<p class="eyebrow">10 anos de Amiz</p>
+<h2 class="script">Obrigada por brindar com a gente</h2>
+</div>
+<div class="gal-grid">
+<figure class="mid"><img src="img/10anos/maos-lustre.jpg" alt="As sócias da Amiz na loja, mostrando as duas mãos abertas: 10 anos" loading="lazy"></figure>
+<figure><img src="img/10anos/maos-loja.jpg" alt="Sócias da Amiz com as mãos abertas dentro da loja" loading="lazy"></figure>
+</div>
+</div>
+</section>
+
+<section class="det" id="loja">
+<svg class="ramo" width="220" viewBox="0 0 230 120" fill="none" aria-hidden="true"><path d="M8 96C60 84 120 52 212 18" stroke="#5E7A6C" stroke-width="1.4" stroke-linecap="round"/><path d="M19.8 93.0l9.8 7.8 M19.8 93.0l4.3 -11.8 M23.9 91.8l9.8 7.6 M23.9 91.8l4.1 -11.7 M27.9 90.6l9.8 7.4 M27.9 90.6l3.9 -11.6 M32.0 89.3l9.7 7.2 M32.0 89.3l3.7 -11.5 M36.2 88.0l9.7 7.0 M36.2 88.0l3.5 -11.4 M40.4 86.5l9.6 6.8 M40.4 86.5l3.4 -11.3 M44.6 85.1l9.6 6.7 M44.6 85.1l3.2 -11.2 M48.9 83.5l9.5 6.5 M48.9 83.5l3.1 -11.1 M53.2 81.9l9.4 6.4 M53.2 81.9l3.0 -11.0 M57.6 80.3l9.4 6.2 M57.6 80.3l2.9 -10.9 M62.1 78.6l9.3 6.1 M62.1 78.6l2.8 -10.8 M66.6 76.8l9.2 6.0 M66.6 76.8l2.7 -10.6 M71.1 75.0l9.1 5.8 M71.1 75.0l2.6 -10.5 M75.8 73.2l9.0 5.7 M75.8 73.2l2.5 -10.4 M80.5 71.2l8.9 5.6 M80.5 71.2l2.4 -10.2 M85.2 69.3l8.8 5.5 M85.2 69.3l2.4 -10.1 M90.1 67.3l8.7 5.4 M90.1 67.3l2.3 -10.0 M95.0 65.2l8.6 5.3 M95.0 65.2l2.3 -9.8 M100.0 63.2l8.4 5.2 M100.0 63.2l2.2 -9.7 M105.1 61.0l8.3 5.1 M105.1 61.0l2.2 -9.5 M110.2 58.9l8.2 5.1 M110.2 58.9l2.1 -9.4 M115.4 56.7l8.1 5.0 M115.4 56.7l2.1 -9.3 M120.7 54.5l8.0 4.9 M120.7 54.5l2.1 -9.1 M126.1 52.2l7.8 4.8 M126.1 52.2l2.0 -9.0 M131.6 49.9l7.7 4.8 M131.6 49.9l2.0 -8.8 M137.2 47.6l7.6 4.7 M137.2 47.6l2.0 -8.7 M142.9 45.2l7.4 4.6 M142.9 45.2l2.0 -8.5 M148.6 42.8l7.3 4.6 M148.6 42.8l2.0 -8.4 M154.5 40.4l7.2 4.5 M154.5 40.4l2.0 -8.2 M160.4 38.0l7.0 4.5 M160.4 38.0l1.9 -8.1 M166.5 35.6l6.9 4.4 M166.5 35.6l1.9 -7.9 M172.7 33.1l6.7 4.3 M172.7 33.1l1.9 -7.8 M179.0 30.6l6.6 4.3 M179.0 30.6l1.9 -7.6 M185.3 28.1l6.5 4.2 M185.3 28.1l1.9 -7.5 M191.8 25.6l6.3 4.2 M191.8 25.6l1.9 -7.3 M198.4 23.1l6.2 4.1 M198.4 23.1l1.9 -7.2 M205.2 20.5l6.1 4.1 M205.2 20.5l1.9 -7.0" stroke="#5E7A6C" stroke-width="1" stroke-linecap="round" opacity=".85"/><circle cx="96" cy="78" r="4.2" fill="#7A2E38"/><circle cx="105" cy="84" r="3.6" fill="#8E3A44"/><circle cx="91" cy="87" r="3.2" fill="#7A2E38"/><path d="M150 46l2.2 5.4 5.4 2.2-5.4 2.2-2.2 5.4-2.2-5.4-5.4-2.2 5.4-2.2z" fill="#C9A66B"/></svg>
+<div class="wrap">
+<p class="eyebrow" style="text-align:center">Visite a Amiz</p>
+<h2 class="script">Te esperamos na loja</h2>
 <div class="cards">
 <div class="card">
-<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#C9A66B" stroke-width="1.4" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/><path d="M12 18.2s-3.2-1.9-3.2-3.9a1.6 1.6 0 0 1 3.2-.6 1.6 1.6 0 0 1 3.2.6c0 2-3.2 3.9-3.2 3.9z"/></svg>
-<h3>Data</h3>
-<p>10 de dezembro<small>Quinta-feira</small></p>
-</div>
-<div class="card">
-<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#C9A66B" stroke-width="1.4" aria-hidden="true"><path d="M8 3h8l-1 7a3 3 0 0 1-6 0z"/><path d="M12 13v7M8.5 21h7"/></svg>
-<h3>Horário</h3>
-<p>A partir das 17h<small>Coquetel de comemoração</small></p>
-</div>
-<div class="card">
 <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#C9A66B" stroke-width="1.4" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
-<h3>Local</h3>
+<h3>Endereço</h3>
 <p>Loja Amiz<small>R. do Comércio, 245 – São João Batista<br>Santa Luzia – MG</small></p>
 <a class="lnk" href="https://www.google.com/maps/search/?api=1&amp;query=R.%20do%20Com%C3%A9rcio%2C%20245%20-%20S%C3%A3o%20Jo%C3%A3o%20Batista%2C%20Santa%20Luzia%20-%20MG" target="_blank" rel="noopener">Ver no mapa</a>
 </div>
+<div class="card">
+<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#C9A66B" stroke-width="1.4" aria-hidden="true"><path d="M4 20l1.3-3.8A8 8 0 1 1 8 19z"/><path d="M9 9.5c.3 2 2.5 4.2 4.5 4.5l1.2-1.2 2 1-.6 1.6c-3.6.2-7.7-3.9-7.5-7.5l1.6-.6 1 2z"/></svg>
+<h3>WhatsApp</h3>
+<p>Atendimento<small><a data-direct href="https://wa.me/5531986718892" target="_blank" rel="noopener">Gi · (31) 98671-8892</a><br><a data-direct href="https://wa.me/5531992728584" target="_blank" rel="noopener">Rafa · (31) 99272-8584</a></small></p>
+</div>
+<div class="card">
+<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#C9A66B" stroke-width="1.4" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r=".9" fill="#C9A66B"/></svg>
+<h3>Instagram</h3>
+<p>@amiz.oficial<small>Novidades e lançamentos</small></p>
+<a class="lnk" href="https://www.instagram.com/amiz.oficial" target="_blank" rel="noopener">Seguir</a>
+</div>
 </div>
 <div class="ctas">
-<a class="btn btn-main" href="https://wa.me/5531986718892?text=Ol%C3%A1%2C%20Amiz%21%20Quero%20confirmar%20minha%20presen%C3%A7a%20no%20coquetel%20de%2010%20anos%2C%20dia%2010%2F12%20%C3%A0s%2017h." target="_blank" rel="noopener">Confirmar presença</a>
+<a class="btn btn-main" href="https://wa.me/5531986718892?text=Ol%C3%A1%2C%20Amiz%21%20Quero%20ajuda%20para%20escolher%20um%20presente%20de%20Natal." target="_blank" rel="noopener">Escolher meu presente</a>
 </div>
 </div>
 </section>
