@@ -301,6 +301,10 @@ section{position:relative}
 @media(max-width:860px){.bolas{width:96px;right:2%}}
 @media(prefers-reduced-motion:reduce){.bolas .b{animation:none}}
 /* música */
+#musica-prox{display:flex;align-items:center;justify-content:center;width:42px;height:42px;border-radius:50%;border:1.5px solid var(--ouro2);background:rgba(15,42,32,.92);color:var(--marrom);cursor:pointer}
+#musica-prox[hidden]{display:none}
+#musica .tx{max-width:190px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:600px){#musica-prox{width:36px;height:36px}}
 #musica{display:flex;align-items:center;gap:10px;height:42px;padding:0 16px 0 5px;border-radius:999px;border:1.5px solid var(--ouro2);background:rgba(15,42,32,.92);color:var(--marrom);font:600 11px/1 Montserrat, Arial, sans-serif;letter-spacing:.12em;text-transform:uppercase;cursor:pointer;}
 #musica .ic{display:flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:var(--vermelho);color:#FBF3E6}
 #musica .eq{display:none;align-items:flex-end;gap:2px;height:14px}
@@ -330,6 +334,7 @@ section{position:relative}
 </nav>
 <div class="hd-acoes">
 <button id="musica" type="button" aria-pressed="false" aria-label="Tocar música de Natal"><span class="ic"><svg class="play" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg><svg class="pause" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg></span><span class="eq" aria-hidden="true"><i></i><i></i><i></i></span><span class="tx">Música de Natal</span></button>
+<button id="musica-prox" type="button" hidden aria-label="Próxima música" title="Próxima música"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 5v14l9-7zM14 5v14l0 0 0-14zM15 5h3v14h-3z"/></svg></button>
 <a class="btn btn-main" href="https://wa.me/5531986718892?text=Ol%C3%A1%2C%20Amiz%21%20Quero%20ajuda%20para%20escolher%20um%20presente%20de%20Natal." target="_blank" rel="noopener"><span class="m-hide">Falar no </span>WhatsApp</a>
 </div>
 </div>
@@ -744,33 +749,33 @@ section{position:relative}
       x.beginPath();x.arc(p.x,p.y,p.r,0,6.283);x.fillStyle='rgba(246,238,224,'+p.o+')';x.fill()}}
     requestAnimationFrame(loop)})();
 })();
-/* música: "Noite Feliz" (domínio público) tocada como caixinha de música */
+/* música: canções de Natal de domínio público, tocadas como caixinha de música */
 (function(){
-  var bt=document.getElementById('musica'),tx=bt.querySelector('.tx'),ctx=null,out,tocando=false,timer=null,prox=0,idx=0,BEAT=.56;
-  var N={C3:130.81,D3:146.83,E3:164.81,F3:174.61,G3:196,A3:220,B3:246.94,C4:261.63,D4:293.66,E4:329.63,F4:349.23,G4:392,A4:440,B4:493.88,C5:523.25,D5:587.33,E5:659.25,F5:698.46};
-  var MEL=[['G4',1.5],['A4',.5],['G4',1],['E4',3],['G4',1.5],['A4',.5],['G4',1],['E4',3],['D5',2],['D5',1],['B4',3],['C5',2],['C5',1],['G4',3],
-    ['A4',2],['A4',1],['C5',1.5],['B4',.5],['A4',1],['G4',1.5],['A4',.5],['G4',1],['E4',3],['A4',2],['A4',1],['C5',1.5],['B4',.5],['A4',1],['G4',1.5],['A4',.5],['G4',1],['E4',3],
-    ['D5',2],['D5',1],['F5',1.5],['D5',.5],['B4',1],['C5',3],['E5',3],['C5',1],['G4',1],['E4',1],['G4',1.5],['F4',.5],['D4',1],['C4',3],[null,3]];
-  var BAIXO=['C','C','C','C','G','G','C','C','F','F','C','C','F','F','C','C','G','G','C','C','C','G','C','C'];
-  var ARP={C:['C3','G3','E4'],G:['G3','D4','B3'],F:['F3','C4','A3']};
-  var ev=[],t=0;MEL.forEach(function(m){if(m[0])ev.push([t,m[0],.2,2.2]);t+=m[1]});
-  BAIXO.forEach(function(c,i){ARP[c].forEach(function(n,j){ev.push([i*3+j,n,j?.06:.09,1.6])})});
-  ev.sort(function(a,b){return a[0]-b[0]});var TOTAL=t;
-  function sino(f,quando,vol,dur){
-    [[1,1],[2,.32],[3,.1],[4.2,.05]].forEach(function(p){
-      var o=ctx.createOscillator(),g=ctx.createGain();o.type='sine';o.frequency.value=f*p[0];
-      g.gain.setValueAtTime(0,quando);g.gain.linearRampToValueAtTime(vol*p[1],quando+.008);g.gain.exponentialRampToValueAtTime(.0001,quando+dur/(p[0]>1?p[0]*.7:1));
-      o.connect(g);g.connect(out);o.start(quando);o.stop(quando+dur+.1)});
-  }
-  function agenda(){
-    while(prox<ctx.currentTime+.6){
-      var e=ev[idx],base=prox;
-      sino(N[e[1]],ctx.currentTime>base?ctx.currentTime+.01:base,e[2],e[3]);
-      idx++;if(idx>=ev.length){idx=0;inicio+=TOTAL*BEAT+1.2}
-      prox=inicio+ev[idx][0]*BEAT;
-    }
-  }
-  var inicio=0;
+  var bt=document.getElementById('musica'),px=document.getElementById('musica-prox'),tx=bt.querySelector('.tx'),
+      ctx=null,out,faixa=null,tocando=false,timer=null,prox=0,idx=0,inicio=0,ev=[],cur=0,BEAT=.5;
+  function hz(n){var m=n.match(/^([A-G])(#?)(\d)$/),s={C:0,D:2,E:4,F:5,G:7,A:9,B:11}[m[1]]+(m[2]?1:0);return 440*Math.pow(2,(s+(+m[3]+1)*12-69)/12)}
+  var AC={C:['C3','G3','E4'],G:['G2','D3','B3'],F:['F2','C3','A3'],D:['D3','A3','F#4'],E:['E3','B3','G#4'],Am:['A2','E3','C4']};
+  function M(s){return s.trim().split(/\s+/).map(function(t){var p=t.split(':');return[p[0]==='-'?null:p[0],+p[1]]})}
+  var MUS=[
+    {n:'Noite Feliz',b:.56,bar:3,pick:0,
+     m:M('G4:1.5 A4:.5 G4:1 E4:3 G4:1.5 A4:.5 G4:1 E4:3 D5:2 D5:1 B4:3 C5:2 C5:1 G4:3 A4:2 A4:1 C5:1.5 B4:.5 A4:1 G4:1.5 A4:.5 G4:1 E4:3 A4:2 A4:1 C5:1.5 B4:.5 A4:1 G4:1.5 A4:.5 G4:1 E4:3 D5:2 D5:1 F5:1.5 D5:.5 B4:1 C5:3 E5:3 C5:1 G4:1 E4:1 G4:1.5 F4:.5 D4:1 C4:3 -:3'),
+     a:'C C C C G G C C F F C C F F C C G G C C C G C C'},
+    {n:'Bate o Sino (Jingle Bells)',b:.33,bar:4,pick:0,
+     m:M('E4:1 E4:1 E4:2 E4:1 E4:1 E4:2 E4:1 G4:1 C4:1.5 D4:.5 E4:4 F4:1 F4:1 F4:1.5 F4:.5 F4:1 E4:1 E4:1 E4:.5 E4:.5 E4:1 D4:1 D4:1 E4:1 D4:2 G4:2 E4:1 E4:1 E4:2 E4:1 E4:1 E4:2 E4:1 G4:1 C4:1.5 D4:.5 E4:4 F4:1 F4:1 F4:1.5 F4:.5 F4:1 E4:1 E4:1 E4:.5 E4:.5 G4:1 G4:1 F4:1 D4:1 C4:4'),
+     a:'C C C C F C D G C C C C F C G C'},
+    {n:'We Wish You a Merry Christmas',b:.42,bar:3,pick:1,
+     m:M('G4:1 C5:1 C5:.5 D5:.5 C5:.5 B4:.5 A4:1 A4:1 A4:1 D5:1 D5:.5 E5:.5 D5:.5 C5:.5 B4:1 G4:1 G4:1 E5:1 E5:.5 F5:.5 E5:.5 D5:.5 C5:1 A4:1 G4:.5 G4:.5 A4:1 D5:1 B4:1 C5:2 G4:1 C5:1 C5:1 C5:1 B4:2 B4:1 C5:1 B4:1 A4:1 G4:2 D5:1 E5:1 D5:1 C5:1 G5:1 G4:1 G4:.5 G4:.5 A4:1 D5:1 B4:1 C5:3'),
+     a:'C F D G E Am G C C G Am G C C G C'},
+    {n:'Deck the Halls',b:.36,bar:4,pick:0,
+     m:M('G4:1.5 F4:.5 E4:1 D4:1 C4:1 D4:1 E4:1 C4:1 D4:.5 E4:.5 F4:.5 D4:.5 E4:1.5 D4:.5 C4:1 B3:1 C4:2 G4:1.5 F4:.5 E4:1 D4:1 C4:1 D4:1 E4:1 C4:1 D4:.5 E4:.5 F4:.5 D4:.5 E4:1.5 D4:.5 C4:1 B3:1 C4:2 D4:1.5 E4:.5 F4:1 D4:1 E4:1.5 F4:.5 G4:1 D4:1 E4:.5 F#4:.5 G4:1 A4:.5 B4:.5 C5:1 B4:1 A4:1 G4:2 G4:1.5 F4:.5 E4:1 D4:1 C4:1 D4:1 E4:1 C4:1 A4:.5 A4:.5 A4:.5 A4:.5 G4:1.5 F4:.5 E4:1 D4:1 C4:2'),
+     a:'C C G C C C G C G C D G C C F C'},
+    {n:'Alegria ao Mundo (Joy to the World)',b:.5,bar:2,pick:0,
+     m:M('C5:1 B4:.75 A4:.25 G4:1.5 F4:.5 E4:1 D4:1 C4:1.5 G4:.5 A4:1.5 A4:.5 B4:1.5 B4:.5 C5:2.5 C5:.5 C5:.5 B4:.5 A4:.5 G4:.5 G4:.75 F4:.25 E4:.5 C5:.5 C5:.5 B4:.5 A4:.5 G4:.5 G4:.75 F4:.25 E4:1 G4:.5 F4:.5 E4:1 D4:1 C4:2'),
+     a:'C C G C F G C C C C C C G C'},
+    {n:'Adeste Fideles',b:.5,bar:4,pick:1,
+     m:M('C5:1 C5:2 G4:1 C5:1 D5:2 G4:2 E5:1 D5:1 E5:1 F5:1 E5:2 D5:1 C5:1 C5:2 B4:1 A4:1 B4:1 C5:1 D5:1 E5:1 B4:2 A4:1.5 G4:.5 G4:4'),
+     a:'C G C C F G G G'}
+  ];
   function monta(){
     ctx=new (window.AudioContext||window.webkitAudioContext)();
     var mestre=ctx.createGain();mestre.gain.value=.5;mestre.connect(ctx.destination);
@@ -778,17 +783,46 @@ section{position:relative}
     for(var ch=0;ch<2;ch++){var d=ir.getChannelData(ch);for(var i=0;i<len;i++)d[i]=(Math.random()*2-1)*Math.pow(1-i/len,3.2)}
     rev.buffer=ir;var molhado=ctx.createGain();molhado.gain.value=.38;rev.connect(molhado);molhado.connect(mestre);
     out=ctx.createGain();out.gain.value=.55;out.connect(mestre);out.connect(rev);
-    inicio=ctx.currentTime+.15;idx=0;prox=inicio;
   }
-  function liga(){if(!ctx)monta();ctx.resume();if(!timer)timer=setInterval(agenda,120);agenda();tocando=true;bt.classList.add('on');bt.setAttribute('aria-pressed','true');bt.setAttribute('aria-label','Pausar música de Natal');tx.textContent='Pausar música'}
-  function desliga(){tocando=false;if(ctx)ctx.suspend();bt.classList.remove('on');bt.setAttribute('aria-pressed','false');bt.setAttribute('aria-label','Tocar música de Natal');tx.textContent='Música de Natal'}
+  function sino(f,quando,vol,dur){
+    [[1,1],[2,.32],[3,.1],[4.2,.05]].forEach(function(p){
+      var o=ctx.createOscillator(),g=ctx.createGain();o.type='sine';o.frequency.value=f*p[0];
+      g.gain.setValueAtTime(0,quando);g.gain.linearRampToValueAtTime(vol*p[1],quando+.008);g.gain.exponentialRampToValueAtTime(.0001,quando+dur/(p[0]>1?p[0]*.7:1));
+      o.connect(g);g.connect(faixa);o.start(quando);o.stop(quando+dur+.1)});
+  }
+  function carrega(i,quando){
+    cur=(i+MUS.length)%MUS.length;var s=MUS[cur],t=0;ev=[];BEAT=s.b;
+    s.m.forEach(function(x){if(x[0])ev.push([t,hz(x[0]),.2,2.2]);t+=x[1]});
+    s.a.split(' ').forEach(function(c,k){var ns=AC[c],b0=s.pick+k*s.bar;
+      for(var j=0;j<s.bar;j++)ev.push([b0+j,hz(ns[j%3]),j?.055:.085,1.6])});
+    ev.sort(function(a,b){return a[0]-b[0]});s.total=Math.max(t,s.pick+s.a.split(' ').length*s.bar);
+    if(faixa){var velha=faixa;velha.gain.setTargetAtTime(0,ctx.currentTime,.06);setTimeout(function(){velha.disconnect()},800)}
+    faixa=ctx.createGain();faixa.connect(out);
+    inicio=quando;idx=0;prox=inicio+ev[0][0]*BEAT;
+    if(tocando)tx.textContent=s.n;
+  }
+  function agenda(){
+    while(prox<ctx.currentTime+.6){
+      var e=ev[idx];sino(e[1],Math.max(prox,ctx.currentTime+.01),e[2],e[3]);idx++;
+      if(idx>=ev.length){carrega(cur+1,inicio+MUS[cur].total*BEAT+1.6);return}
+      prox=inicio+ev[idx][0]*BEAT;
+    }
+  }
+  function liga(){
+    if(!ctx){monta();carrega(Math.floor(Math.random()*MUS.length),ctx.currentTime+.15)}
+    ctx.resume();if(!timer)timer=setInterval(agenda,120);agenda();
+    tocando=true;bt.classList.add('on');px.hidden=false;bt.setAttribute('aria-pressed','true');bt.setAttribute('aria-label','Pausar música de Natal');tx.textContent=MUS[cur].n;
+  }
+  function desliga(){tocando=false;if(ctx)ctx.suspend();bt.classList.remove('on');px.hidden=true;bt.setAttribute('aria-pressed','false');bt.setAttribute('aria-label','Tocar música de Natal');tx.textContent='Música de Natal'}
   var manual=false;
   bt.addEventListener('click',function(){manual=true;if(tocando){desliga();try{localStorage.setItem('amizMusica','off')}catch(e){}}else{liga();try{localStorage.removeItem('amizMusica')}catch(e){}}});
+  px.addEventListener('click',function(){manual=true;if(!ctx)return;carrega(cur+1,ctx.currentTime+.25);agenda()});
   var off=false;try{off=localStorage.getItem('amizMusica')==='off'}catch(e){}
-  function primeiro(e){if(e.target.closest&&e.target.closest('#musica'))return;tira();if(!off&&!manual&&!tocando)liga()}
+  function primeiro(e){if(e.target.closest&&e.target.closest('#musica,#musica-prox'))return;tira();if(!off&&!manual&&!tocando)liga()}
   function tira(){['pointerdown','keydown','touchstart'].forEach(function(n){removeEventListener(n,primeiro,true)})}
   if(!off)['pointerdown','keydown','touchstart'].forEach(function(n){addEventListener(n,primeiro,true)});
   document.addEventListener('visibilitychange',function(){if(!ctx)return;if(document.hidden)ctx.suspend();else if(tocando)ctx.resume()});
+  window.__amizMusicas=MUS.map(function(s){return s.n});
 })();
 </script>
 </body>
