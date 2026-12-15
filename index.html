@@ -13,12 +13,12 @@
 <meta property="og:image:height" content="630">
 <meta property="og:url" content="https://amiz-acessorios.vercel.app/">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#F5EBDF">
+<meta name="theme-color" content="#163A2D">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;family=Great+Vibes&amp;family=Montserrat:wght@400;500;600;700&amp;display=swap">
 <style>
-:root{--creme:#F5EBDF;--creme2:#EFE2D1;--papel:#FBF6F0;--marrom:#5A3A26;--marrom2:#7A5A44;--ouro:#B08A4E;--ouro2:#C9A66B;--rosa:#B5708F;--linha:#E2D2BD;--verde:#22403A;--verde2:#2E5249;--vinho:#7A2E38}
+:root{--creme:#163A2D;--creme2:#1D4537;--papel:#1A3F31;--marrom:#F1E6D3;--marrom2:#D3C3A7;--ouro:#D4B47A;--ouro2:#C9A66B;--rosa:#B5708F;--linha:rgba(212,180,122,.24);--verde:#0F2A20;--verde2:#2E5249;--vinho:#B3242E;--vermelho:#B3242E;--vermelho2:#8F1B24;--card:#1F4739}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--creme);color:var(--marrom);font:400 16px/1.65 Montserrat, Arial, sans-serif;-webkit-font-smoothing:antialiased}
@@ -230,6 +230,65 @@ footer p a{color:#9A8370}
   .vt-head h3 .script{font-size:28px}.vt-head h3 .serif{font-size:22px}.vt-head{gap:8px}.vt-head .tg{width:24px;height:24px}
   .vt-head{flex-wrap:wrap;row-gap:4px}.vt-head h3 .serif{white-space:nowrap}.vt-head small{flex-basis:100%;padding-left:32px;font-size:9px;letter-spacing:.12em}
 }
+
+/* tema verde natalino */
+body{background:var(--creme)}
+.btn-main{background:var(--vermelho);color:#FBF3E6;box-shadow:0 10px 24px -8px rgba(179,36,46,.55)}
+.btn-main:hover{background:var(--vermelho2)}
+.btn-line{border-color:var(--ouro);color:var(--marrom)}
+.btn-line:hover{background:rgba(212,180,122,.12)}
+header{background:rgba(22,58,45,.94);border-bottom-color:var(--linha)}
+.fita{background:var(--vermelho);color:#FBEFE0}
+.fita span{color:#F3D9A4}
+.wave.a{background:radial-gradient(circle,rgba(255,255,255,.045),rgba(255,255,255,0) 70%)}
+.wave.b{background:radial-gradient(circle at 40% 60%,rgba(212,180,122,.10),rgba(212,180,122,0) 70%)}
+.hero-img .frame{box-shadow:0 30px 60px -20px rgba(0,0,0,.55);outline:1px solid rgba(212,180,122,.35);outline-offset:8px}
+.badge{background:var(--vermelho)!important;border-color:#E6C98F!important}
+.badge b{color:#FBEFE0!important}.badge span{color:#F3D9A4!important}.badge i{background:#F3D9A4!important}
+.faixas a{background:rgba(255,255,255,.04);color:var(--marrom)}
+.faixas a:hover{background:rgba(255,255,255,.09)}
+.faixas a::before{background:var(--vermelho);box-shadow:0 0 0 3px rgba(179,36,46,.25)}
+.pc{background:var(--card);border-color:var(--linha)}
+.pc .more{background:rgba(15,42,32,.82);color:var(--marrom)}
+.pc .cta{background:var(--vermelho);color:#FBF3E6}
+.pc .cta:hover{background:var(--vermelho2)}
+.vit .pc .pr,.col .pc .pr{color:var(--marrom)}
+.vt-head small{color:var(--ouro)}
+.vazio{background:rgba(255,255,255,.03);color:var(--marrom2)}
+.vit{background:var(--papel)}
+.convite{background:var(--papel)}
+.det{background:var(--verde)}
+.det h2,.card p{color:var(--marrom)}
+.card p small,.det .card p small a{color:var(--marrom2)}
+.det .btn-main{background:var(--vermelho);color:#FBF3E6}
+.det .btn-main:hover{background:var(--vermelho2)}
+footer{background:var(--verde)}
+footer p,footer p a{color:var(--marrom2)}
+#topo-btn{background:var(--vermelho)!important;color:#FBF3E6!important}
+#vd .bx{background:#1A3F31;color:var(--marrom)}
+#lb .cap a{background:var(--vermelho);color:#FBF3E6}
+section{position:relative}
+.vit::before,.col::before,.convite::before,.gal::before{content:"";position:absolute;left:50%;top:-1px;transform:translateX(-50%);width:min(320px,60%);height:2px;background:linear-gradient(90deg,transparent,var(--vermelho),transparent)}
+/* bolas penduradas */
+.bolas{position:absolute;top:0;right:3%;z-index:3;pointer-events:none;width:170px;height:auto}
+.bolas .b{transform-origin:50% 0;animation:balanca 5s ease-in-out infinite}
+.bolas .b2{animation-delay:-1.6s}.bolas .b3{animation-delay:-3.1s}
+@keyframes balanca{0%,100%{transform:rotate(-2.2deg)}50%{transform:rotate(2.2deg)}}
+#neve{position:absolute;inset:0;z-index:0;pointer-events:none;width:100%;height:100%}
+@media(max-width:860px){.bolas{width:96px;right:2%}}
+@media(prefers-reduced-motion:reduce){.bolas .b{animation:none}}
+/* música */
+#musica{display:flex;align-items:center;gap:10px;height:42px;padding:0 16px 0 5px;border-radius:999px;border:1.5px solid var(--ouro2);background:rgba(15,42,32,.92);color:var(--marrom);font:600 11px/1 Montserrat, Arial, sans-serif;letter-spacing:.12em;text-transform:uppercase;cursor:pointer;}
+#musica .ic{display:flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:var(--vermelho);color:#FBF3E6}
+#musica .eq{display:none;align-items:flex-end;gap:2px;height:14px}
+#musica .eq i{display:block;width:3px;background:var(--ouro);border-radius:2px;animation:eq 1s ease-in-out infinite}
+#musica .eq i:nth-child(2){animation-delay:-.3s}#musica .eq i:nth-child(3){animation-delay:-.6s}
+@keyframes eq{0%,100%{height:4px}50%{height:14px}}
+#musica.on .eq{display:flex}
+#musica .pause{display:none}#musica.on .pause{display:block}#musica.on .play{display:none}
+.hd-acoes{display:flex;align-items:center;gap:10px}
+@media(max-width:600px){.hd .m-hide{display:none}}
+@media(max-width:600px){#musica{padding:0 4px;gap:0}#musica .tx,#musica .eq{display:none!important}#musica .ic{width:32px;height:32px}.hd-acoes{gap:8px}}
 </style>
 <script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};</script>
 <script defer src="/_vercel/insights/script.js"></script>
@@ -239,19 +298,29 @@ footer p a{color:#9A8370}
 <div class="fita">Natal Amiz <span>·</span> Coleção 10 anos<em> <span>·</span> Presentes que brilham</em></div>
 <header>
 <div class="wrap hd">
-<a href="#topo" aria-label="Amiz 10 Anos, voltar ao topo"><img src="img/10anos/logo-10anos.png" alt="Amiz 10 Anos"></a>
+<a href="#topo" aria-label="Amiz 10 Anos, voltar ao topo"><img src="img/10anos/logo-natal.png" alt="Amiz 10 Anos"></a>
 <nav aria-label="Seções">
 <a href="#vitrines">Vitrines</a>
 <a href="#colecao">Coleção</a>
 <a href="#fotos">Fotos</a>
 <a href="#loja">A loja</a>
 </nav>
-<a class="btn btn-main" href="https://wa.me/5531986718892?text=Ol%C3%A1%2C%20Amiz%21%20Quero%20ajuda%20para%20escolher%20um%20presente%20de%20Natal." target="_blank" rel="noopener">Falar no WhatsApp</a>
+<div class="hd-acoes">
+<button id="musica" type="button" aria-pressed="false" aria-label="Tocar música de Natal"><span class="ic"><svg class="play" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg><svg class="pause" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg></span><span class="eq" aria-hidden="true"><i></i><i></i><i></i></span><span class="tx">Música de Natal</span></button>
+<a class="btn btn-main" href="https://wa.me/5531986718892?text=Ol%C3%A1%2C%20Amiz%21%20Quero%20ajuda%20para%20escolher%20um%20presente%20de%20Natal." target="_blank" rel="noopener"><span class="m-hide">Falar no </span>WhatsApp</a>
+</div>
 </div>
 </header>
 
 <main id="topo">
 <section class="hero">
+<svg class="bolas" viewBox="0 0 170 210" aria-hidden="true">
+<g class="b b1"><path d="M30 0v92" stroke="#D4B47A" stroke-width="1"/><rect x="25" y="90" width="10" height="7" rx="1.5" fill="#D4B47A"/><circle cx="30" cy="115" r="19" fill="#B3242E"/><circle cx="30" cy="115" r="19" fill="url(#bril)"/><path d="M13 113c10 4 24 4 34 0" stroke="#E6C98F" stroke-width="1" fill="none" opacity=".7"/></g>
+<g class="b b2"><path d="M85 0v140" stroke="#D4B47A" stroke-width="1"/><rect x="80" y="138" width="10" height="7" rx="1.5" fill="#D4B47A"/><circle cx="85" cy="166" r="24" fill="#D4B47A"/><circle cx="85" cy="166" r="24" fill="url(#bril)"/><path d="M63 162c14 6 30 6 44 0M65 173c13 5 27 5 40 0" stroke="#B3242E" stroke-width="1.2" fill="none" opacity=".8"/></g>
+<g class="b b3"><path d="M140 0v64" stroke="#D4B47A" stroke-width="1"/><rect x="135" y="62" width="10" height="7" rx="1.5" fill="#D4B47A"/><circle cx="140" cy="84" r="15" fill="#8F1B24"/><circle cx="140" cy="84" r="15" fill="url(#bril)"/></g>
+<defs><radialGradient id="bril" cx="35%" cy="30%" r="70%"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset=".35" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#000" stop-opacity=".25"/></radialGradient></defs>
+</svg>
+<canvas id="neve" aria-hidden="true"></canvas>
 <div class="wave a"></div><div class="wave b"></div>
 <svg class="st s1" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0l2.4 9.6L24 12l-9.6 2.4L12 24l-2.4-9.6L0 12l9.6-2.4z" fill="#C9A66B"/></svg><svg class="st s2" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0l2.4 9.6L24 12l-9.6 2.4L12 24l-2.4-9.6L0 12l9.6-2.4z" fill="#C9A66B"/></svg><svg class="st s3" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0l2.4 9.6L24 12l-9.6 2.4L12 24l-2.4-9.6L0 12l9.6-2.4z" fill="#C9A66B"/></svg><svg class="st s4" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0l2.4 9.6L24 12l-9.6 2.4L12 24l-2.4-9.6L0 12l9.6-2.4z" fill="#C9A66B"/></svg>
 <div class="wrap">
@@ -271,7 +340,7 @@ footer p a{color:#9A8370}
 </div>
 </div>
 <div class="hero-img">
-<svg class="ramo" width="220" viewBox="0 0 230 120" fill="none" aria-hidden="true"><path d="M8 96C60 84 120 52 212 18" stroke="#5E7A6C" stroke-width="1.4" stroke-linecap="round"/><path d="M19.8 93.0l9.8 7.8 M19.8 93.0l4.3 -11.8 M23.9 91.8l9.8 7.6 M23.9 91.8l4.1 -11.7 M27.9 90.6l9.8 7.4 M27.9 90.6l3.9 -11.6 M32.0 89.3l9.7 7.2 M32.0 89.3l3.7 -11.5 M36.2 88.0l9.7 7.0 M36.2 88.0l3.5 -11.4 M40.4 86.5l9.6 6.8 M40.4 86.5l3.4 -11.3 M44.6 85.1l9.6 6.7 M44.6 85.1l3.2 -11.2 M48.9 83.5l9.5 6.5 M48.9 83.5l3.1 -11.1 M53.2 81.9l9.4 6.4 M53.2 81.9l3.0 -11.0 M57.6 80.3l9.4 6.2 M57.6 80.3l2.9 -10.9 M62.1 78.6l9.3 6.1 M62.1 78.6l2.8 -10.8 M66.6 76.8l9.2 6.0 M66.6 76.8l2.7 -10.6 M71.1 75.0l9.1 5.8 M71.1 75.0l2.6 -10.5 M75.8 73.2l9.0 5.7 M75.8 73.2l2.5 -10.4 M80.5 71.2l8.9 5.6 M80.5 71.2l2.4 -10.2 M85.2 69.3l8.8 5.5 M85.2 69.3l2.4 -10.1 M90.1 67.3l8.7 5.4 M90.1 67.3l2.3 -10.0 M95.0 65.2l8.6 5.3 M95.0 65.2l2.3 -9.8 M100.0 63.2l8.4 5.2 M100.0 63.2l2.2 -9.7 M105.1 61.0l8.3 5.1 M105.1 61.0l2.2 -9.5 M110.2 58.9l8.2 5.1 M110.2 58.9l2.1 -9.4 M115.4 56.7l8.1 5.0 M115.4 56.7l2.1 -9.3 M120.7 54.5l8.0 4.9 M120.7 54.5l2.1 -9.1 M126.1 52.2l7.8 4.8 M126.1 52.2l2.0 -9.0 M131.6 49.9l7.7 4.8 M131.6 49.9l2.0 -8.8 M137.2 47.6l7.6 4.7 M137.2 47.6l2.0 -8.7 M142.9 45.2l7.4 4.6 M142.9 45.2l2.0 -8.5 M148.6 42.8l7.3 4.6 M148.6 42.8l2.0 -8.4 M154.5 40.4l7.2 4.5 M154.5 40.4l2.0 -8.2 M160.4 38.0l7.0 4.5 M160.4 38.0l1.9 -8.1 M166.5 35.6l6.9 4.4 M166.5 35.6l1.9 -7.9 M172.7 33.1l6.7 4.3 M172.7 33.1l1.9 -7.8 M179.0 30.6l6.6 4.3 M179.0 30.6l1.9 -7.6 M185.3 28.1l6.5 4.2 M185.3 28.1l1.9 -7.5 M191.8 25.6l6.3 4.2 M191.8 25.6l1.9 -7.3 M198.4 23.1l6.2 4.1 M198.4 23.1l1.9 -7.2 M205.2 20.5l6.1 4.1 M205.2 20.5l1.9 -7.0" stroke="#5E7A6C" stroke-width="1" stroke-linecap="round" opacity=".85"/><circle cx="96" cy="78" r="4.2" fill="#7A2E38"/><circle cx="105" cy="84" r="3.6" fill="#8E3A44"/><circle cx="91" cy="87" r="3.2" fill="#7A2E38"/><path d="M150 46l2.2 5.4 5.4 2.2-5.4 2.2-2.2 5.4-2.2-5.4-5.4-2.2 5.4-2.2z" fill="#C9A66B"/></svg>
+<svg class="ramo" width="220" viewBox="0 0 230 120" fill="none" aria-hidden="true"><path d="M8 96C60 84 120 52 212 18" stroke="#CDB98F" stroke-width="1.4" stroke-linecap="round"/><path d="M19.8 93.0l9.8 7.8 M19.8 93.0l4.3 -11.8 M23.9 91.8l9.8 7.6 M23.9 91.8l4.1 -11.7 M27.9 90.6l9.8 7.4 M27.9 90.6l3.9 -11.6 M32.0 89.3l9.7 7.2 M32.0 89.3l3.7 -11.5 M36.2 88.0l9.7 7.0 M36.2 88.0l3.5 -11.4 M40.4 86.5l9.6 6.8 M40.4 86.5l3.4 -11.3 M44.6 85.1l9.6 6.7 M44.6 85.1l3.2 -11.2 M48.9 83.5l9.5 6.5 M48.9 83.5l3.1 -11.1 M53.2 81.9l9.4 6.4 M53.2 81.9l3.0 -11.0 M57.6 80.3l9.4 6.2 M57.6 80.3l2.9 -10.9 M62.1 78.6l9.3 6.1 M62.1 78.6l2.8 -10.8 M66.6 76.8l9.2 6.0 M66.6 76.8l2.7 -10.6 M71.1 75.0l9.1 5.8 M71.1 75.0l2.6 -10.5 M75.8 73.2l9.0 5.7 M75.8 73.2l2.5 -10.4 M80.5 71.2l8.9 5.6 M80.5 71.2l2.4 -10.2 M85.2 69.3l8.8 5.5 M85.2 69.3l2.4 -10.1 M90.1 67.3l8.7 5.4 M90.1 67.3l2.3 -10.0 M95.0 65.2l8.6 5.3 M95.0 65.2l2.3 -9.8 M100.0 63.2l8.4 5.2 M100.0 63.2l2.2 -9.7 M105.1 61.0l8.3 5.1 M105.1 61.0l2.2 -9.5 M110.2 58.9l8.2 5.1 M110.2 58.9l2.1 -9.4 M115.4 56.7l8.1 5.0 M115.4 56.7l2.1 -9.3 M120.7 54.5l8.0 4.9 M120.7 54.5l2.1 -9.1 M126.1 52.2l7.8 4.8 M126.1 52.2l2.0 -9.0 M131.6 49.9l7.7 4.8 M131.6 49.9l2.0 -8.8 M137.2 47.6l7.6 4.7 M137.2 47.6l2.0 -8.7 M142.9 45.2l7.4 4.6 M142.9 45.2l2.0 -8.5 M148.6 42.8l7.3 4.6 M148.6 42.8l2.0 -8.4 M154.5 40.4l7.2 4.5 M154.5 40.4l2.0 -8.2 M160.4 38.0l7.0 4.5 M160.4 38.0l1.9 -8.1 M166.5 35.6l6.9 4.4 M166.5 35.6l1.9 -7.9 M172.7 33.1l6.7 4.3 M172.7 33.1l1.9 -7.8 M179.0 30.6l6.6 4.3 M179.0 30.6l1.9 -7.6 M185.3 28.1l6.5 4.2 M185.3 28.1l1.9 -7.5 M191.8 25.6l6.3 4.2 M191.8 25.6l1.9 -7.3 M198.4 23.1l6.2 4.1 M198.4 23.1l1.9 -7.2 M205.2 20.5l6.1 4.1 M205.2 20.5l1.9 -7.0" stroke="#CDB98F" stroke-width="1" stroke-linecap="round" opacity=".85"/><circle cx="96" cy="78" r="4.2" fill="#C22F38"/><circle cx="105" cy="84" r="3.6" fill="#A3242D"/><circle cx="91" cy="87" r="3.2" fill="#C22F38"/><path d="M150 46l2.2 5.4 5.4 2.2-5.4 2.2-2.2 5.4-2.2-5.4-5.4-2.2 5.4-2.2z" fill="#C9A66B"/></svg>
 <div class="frame"><img src="img/10anos/brinde.jpg" alt="Sócias da Amiz fazendo um brinde com taças na loja" fetchpriority="high"></div>
 <div class="badge" aria-hidden="true"><span>Natal</span><i></i><b>10</b><span>anos</span></div>
 </div>
@@ -287,13 +356,13 @@ footer p a{color:#9A8370}
 <p class="col-sub">Separamos as peças por faixa de preço para facilitar a sua escolha. Toque na foto para ampliar.</p>
 </div>
 <div class="vt" id="v1">
-<div class="vt-head"><svg class="tg" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#B08A4E" stroke-width="1.3" aria-hidden="true"><path d="M3.5 12.2V4.6c0-.6.5-1.1 1.1-1.1h7.6l8.3 8.3a1.1 1.1 0 0 1 0 1.6l-7.6 7.6a1.1 1.1 0 0 1-1.6 0z"/><circle cx="8" cy="8" r="1.6" fill="#7A2E38" stroke="none"/></svg><h3><span class="script">Presentes</span> <span class="serif">até R$ 29,99</span></h3><small>1 peça</small></div>
+<div class="vt-head"><svg class="tg" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#D4B47A" stroke-width="1.3" aria-hidden="true"><path d="M3.5 12.2V4.6c0-.6.5-1.1 1.1-1.1h7.6l8.3 8.3a1.1 1.1 0 0 1 0 1.6l-7.6 7.6a1.1 1.1 0 0 1-1.6 0z"/><circle cx="8" cy="8" r="1.6" fill="#C22F38" stroke="none"/></svg><h3><span class="script">Presentes</span> <span class="serif">até R$ 29,99</span></h3><small>1 peça</small></div>
 <div class="shelf">
 <article class="pc"><button class="ph" data-fotos="img/colecao/4605.jpg,img/colecao/4606.jpg,img/colecao/4607.jpg" aria-label="Ampliar fotos da peça Nº 17"><img src="img/colecao/4605.jpg" alt="Peça Nº 17 da Coleção 10 Anos" loading="lazy"><span class="more">+2 fotos</span></button><div class="bd"><p class="tp">Colar</p><h3>Nº 17</h3><p class="pr">R$ 29,99</p><a class="cta" href="https://wa.me/5531986718892?text=Ol%C3%A1%2C%20Amiz%21%20Vi%20a%20Cole%C3%A7%C3%A3o%2010%20Anos%20e%20quero%20a%20pe%C3%A7a%20N%C2%BA%2017%0A%0AFoto%3A%20https%3A%2F%2Famiz-acessorios.vercel.app%2Fc%2F17.html" target="_blank" rel="noopener">Quero esta peça</a></div></article>
 </div>
 </div>
 <div class="vt" id="v2">
-<div class="vt-head"><svg class="tg" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#B08A4E" stroke-width="1.3" aria-hidden="true"><path d="M3.5 12.2V4.6c0-.6.5-1.1 1.1-1.1h7.6l8.3 8.3a1.1 1.1 0 0 1 0 1.6l-7.6 7.6a1.1 1.1 0 0 1-1.6 0z"/><circle cx="8" cy="8" r="1.6" fill="#7A2E38" stroke="none"/></svg><h3><span class="script">Presentes</span> <span class="serif">de R$ 30 a R$ 49,99</span></h3><small>15 peças</small></div>
+<div class="vt-head"><svg class="tg" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#D4B47A" stroke-width="1.3" aria-hidden="true"><path d="M3.5 12.2V4.6c0-.6.5-1.1 1.1-1.1h7.6l8.3 8.3a1.1 1.1 0 0 1 0 1.6l-7.6 7.6a1.1 1.1 0 0 1-1.6 0z"/><circle cx="8" cy="8" r="1.6" fill="#C22F38" stroke="none"/></svg><h3><span class="script">Presentes</span> <span class="serif">de R$ 30 a R$ 49,99</span></h3><small>15 peças</small></div>
 <div class="shelf">
 <article class="pc"><button class="ph" data-fotos="img/colecao/4792.jpg,img/colecao/4793.jpg,img/colecao/4794.jpg" aria-label="Ampliar fotos da peça Nº 12"><img src="img/colecao/4792.jpg" alt="Peça Nº 12 da Coleção 10 Anos" loading="lazy"><span class="more">+2 fotos</span></button><div class="bd"><p class="tp">Conjunto</p><h3>Nº 12</h3><p class="pr">R$ 32,99</p><a class="cta" href="https://wa.me/5531986718892?text=Ol%C3%A1%2C%20Amiz%21%20Vi%20a%20Cole%C3%A7%C3%A3o%2010%20Anos%20e%20quero%20a%20pe%C3%A7a%20N%C2%BA%2012%0A%0AFoto%3A%20https%3A%2F%2Famiz-acessorios.vercel.app%2Fc%2F12.html" target="_blank" rel="noopener">Quero esta peça</a></div></article>
 <article class="pc"><button class="ph" data-fotos="img/colecao/4710.jpg,img/colecao/4711.jpg,img/colecao/4712.jpg,img/colecao/4713.jpg,img/colecao/4715.jpg" aria-label="Ampliar fotos da peça Nº 25"><img src="img/colecao/4710.jpg" alt="Peça Nº 25 da Coleção 10 Anos" loading="lazy"><span class="more">+4 fotos</span></button><div class="bd"><p class="tp">Colar</p><h3>Nº 25</h3><p class="pr">R$ 32,99</p><a class="cta" href="https://wa.me/5531986718892?text=Ol%C3%A1%2C%20Amiz%21%20Vi%20a%20Cole%C3%A7%C3%A3o%2010%20Anos%20e%20quero%20a%20pe%C3%A7a%20N%C2%BA%2025%0A%0AFoto%3A%20https%3A%2F%2Famiz-acessorios.vercel.app%2Fc%2F25.html" target="_blank" rel="noopener">Quero esta peça</a></div></article>
@@ -313,7 +382,7 @@ footer p a{color:#9A8370}
 </div>
 </div>
 <div class="vt" id="v3">
-<div class="vt-head"><svg class="tg" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#B08A4E" stroke-width="1.3" aria-hidden="true"><path d="M3.5 12.2V4.6c0-.6.5-1.1 1.1-1.1h7.6l8.3 8.3a1.1 1.1 0 0 1 0 1.6l-7.6 7.6a1.1 1.1 0 0 1-1.6 0z"/><circle cx="8" cy="8" r="1.6" fill="#7A2E38" stroke="none"/></svg><h3><span class="script">Presentes</span> <span class="serif">de R$ 50 a R$ 79,99</span></h3><small>5 peças</small></div>
+<div class="vt-head"><svg class="tg" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#D4B47A" stroke-width="1.3" aria-hidden="true"><path d="M3.5 12.2V4.6c0-.6.5-1.1 1.1-1.1h7.6l8.3 8.3a1.1 1.1 0 0 1 0 1.6l-7.6 7.6a1.1 1.1 0 0 1-1.6 0z"/><circle cx="8" cy="8" r="1.6" fill="#C22F38" stroke="none"/></svg><h3><span class="script">Presentes</span> <span class="serif">de R$ 50 a R$ 79,99</span></h3><small>5 peças</small></div>
 <div class="shelf">
 <article class="pc"><button class="ph" data-fotos="img/colecao/4795.jpg,img/colecao/4796.jpg,img/colecao/4797.jpg,img/colecao/4798.jpg,img/colecao/4799.jpg" aria-label="Ampliar fotos da peça Nº 13"><img src="img/colecao/4795.jpg" alt="Peça Nº 13 da Coleção 10 Anos" loading="lazy"><span class="more">+4 fotos</span></button><div class="bd"><p class="tp">Conjunto</p><h3>Nº 13</h3><p class="pr">R$ 49,99 + piercing R$ 9,99</p><a class="cta" href="https://wa.me/5531986718892?text=Ol%C3%A1%2C%20Amiz%21%20Vi%20a%20Cole%C3%A7%C3%A3o%2010%20Anos%20e%20quero%20a%20pe%C3%A7a%20N%C2%BA%2013%0A%0AFoto%3A%20https%3A%2F%2Famiz-acessorios.vercel.app%2Fc%2F13.html" target="_blank" rel="noopener">Quero esta peça</a></div></article>
 <article class="pc"><button class="ph" data-fotos="img/colecao/4753.jpg,img/colecao/4754.jpg,img/colecao/4755.jpg,img/colecao/4756.jpg" aria-label="Ampliar fotos da peça Nº 05"><img src="img/colecao/4753.jpg" alt="Peça Nº 05 da Coleção 10 Anos" loading="lazy"><span class="more">+3 fotos</span></button><div class="bd"><p class="tp">Conjunto</p><h3>Nº 05</h3><p class="pr">R$ 59,99</p><a class="cta" href="https://wa.me/5531986718892?text=Ol%C3%A1%2C%20Amiz%21%20Vi%20a%20Cole%C3%A7%C3%A3o%2010%20Anos%20e%20quero%20a%20pe%C3%A7a%20N%C2%BA%2005%0A%0AFoto%3A%20https%3A%2F%2Famiz-acessorios.vercel.app%2Fc%2F05.html" target="_blank" rel="noopener">Quero esta peça</a></div></article>
@@ -323,7 +392,7 @@ footer p a{color:#9A8370}
 </div>
 </div>
 <div class="vt" id="v4">
-<div class="vt-head"><svg class="tg" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#B08A4E" stroke-width="1.3" aria-hidden="true"><path d="M3.5 12.2V4.6c0-.6.5-1.1 1.1-1.1h7.6l8.3 8.3a1.1 1.1 0 0 1 0 1.6l-7.6 7.6a1.1 1.1 0 0 1-1.6 0z"/><circle cx="8" cy="8" r="1.6" fill="#7A2E38" stroke="none"/></svg><h3><span class="script">Presentes</span> <span class="serif">acima de R$ 80</span></h3><small>1 peça</small></div>
+<div class="vt-head"><svg class="tg" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#D4B47A" stroke-width="1.3" aria-hidden="true"><path d="M3.5 12.2V4.6c0-.6.5-1.1 1.1-1.1h7.6l8.3 8.3a1.1 1.1 0 0 1 0 1.6l-7.6 7.6a1.1 1.1 0 0 1-1.6 0z"/><circle cx="8" cy="8" r="1.6" fill="#C22F38" stroke="none"/></svg><h3><span class="script">Presentes</span> <span class="serif">acima de R$ 80</span></h3><small>1 peça</small></div>
 <div class="shelf">
 <article class="pc"><button class="ph" data-fotos="img/colecao/4687.jpg,img/colecao/4688.jpg,img/colecao/4689.jpg,img/colecao/4690.jpg" aria-label="Ampliar fotos da peça Nº 02"><img src="img/colecao/4687.jpg" alt="Peça Nº 02 da Coleção 10 Anos" loading="lazy"><span class="more">+3 fotos</span></button><div class="bd"><p class="tp">Conjunto</p><h3>Nº 02</h3><p class="pr">R$ 89,99</p><a class="cta" href="https://wa.me/5531986718892?text=Ol%C3%A1%2C%20Amiz%21%20Vi%20a%20Cole%C3%A7%C3%A3o%2010%20Anos%20e%20quero%20a%20pe%C3%A7a%20N%C2%BA%2002%0A%0AFoto%3A%20https%3A%2F%2Famiz-acessorios.vercel.app%2Fc%2F02.html" target="_blank" rel="noopener">Quero esta peça</a></div></article>
 </div>
@@ -476,7 +545,7 @@ footer p a{color:#9A8370}
 
 <section class="convite" id="mensagem">
 <div class="wrap">
-<svg class="orn" width="150" viewBox="0 0 230 120" fill="none" aria-hidden="true"><path d="M8 96C60 84 120 52 212 18" stroke="#5E7A6C" stroke-width="1.4" stroke-linecap="round"/><path d="M19.8 93.0l9.8 7.8 M19.8 93.0l4.3 -11.8 M23.9 91.8l9.8 7.6 M23.9 91.8l4.1 -11.7 M27.9 90.6l9.8 7.4 M27.9 90.6l3.9 -11.6 M32.0 89.3l9.7 7.2 M32.0 89.3l3.7 -11.5 M36.2 88.0l9.7 7.0 M36.2 88.0l3.5 -11.4 M40.4 86.5l9.6 6.8 M40.4 86.5l3.4 -11.3 M44.6 85.1l9.6 6.7 M44.6 85.1l3.2 -11.2 M48.9 83.5l9.5 6.5 M48.9 83.5l3.1 -11.1 M53.2 81.9l9.4 6.4 M53.2 81.9l3.0 -11.0 M57.6 80.3l9.4 6.2 M57.6 80.3l2.9 -10.9 M62.1 78.6l9.3 6.1 M62.1 78.6l2.8 -10.8 M66.6 76.8l9.2 6.0 M66.6 76.8l2.7 -10.6 M71.1 75.0l9.1 5.8 M71.1 75.0l2.6 -10.5 M75.8 73.2l9.0 5.7 M75.8 73.2l2.5 -10.4 M80.5 71.2l8.9 5.6 M80.5 71.2l2.4 -10.2 M85.2 69.3l8.8 5.5 M85.2 69.3l2.4 -10.1 M90.1 67.3l8.7 5.4 M90.1 67.3l2.3 -10.0 M95.0 65.2l8.6 5.3 M95.0 65.2l2.3 -9.8 M100.0 63.2l8.4 5.2 M100.0 63.2l2.2 -9.7 M105.1 61.0l8.3 5.1 M105.1 61.0l2.2 -9.5 M110.2 58.9l8.2 5.1 M110.2 58.9l2.1 -9.4 M115.4 56.7l8.1 5.0 M115.4 56.7l2.1 -9.3 M120.7 54.5l8.0 4.9 M120.7 54.5l2.1 -9.1 M126.1 52.2l7.8 4.8 M126.1 52.2l2.0 -9.0 M131.6 49.9l7.7 4.8 M131.6 49.9l2.0 -8.8 M137.2 47.6l7.6 4.7 M137.2 47.6l2.0 -8.7 M142.9 45.2l7.4 4.6 M142.9 45.2l2.0 -8.5 M148.6 42.8l7.3 4.6 M148.6 42.8l2.0 -8.4 M154.5 40.4l7.2 4.5 M154.5 40.4l2.0 -8.2 M160.4 38.0l7.0 4.5 M160.4 38.0l1.9 -8.1 M166.5 35.6l6.9 4.4 M166.5 35.6l1.9 -7.9 M172.7 33.1l6.7 4.3 M172.7 33.1l1.9 -7.8 M179.0 30.6l6.6 4.3 M179.0 30.6l1.9 -7.6 M185.3 28.1l6.5 4.2 M185.3 28.1l1.9 -7.5 M191.8 25.6l6.3 4.2 M191.8 25.6l1.9 -7.3 M198.4 23.1l6.2 4.1 M198.4 23.1l1.9 -7.2 M205.2 20.5l6.1 4.1 M205.2 20.5l1.9 -7.0" stroke="#5E7A6C" stroke-width="1" stroke-linecap="round" opacity=".85"/><circle cx="96" cy="78" r="4.2" fill="#7A2E38"/><circle cx="105" cy="84" r="3.6" fill="#8E3A44"/><circle cx="91" cy="87" r="3.2" fill="#7A2E38"/><path d="M150 46l2.2 5.4 5.4 2.2-5.4 2.2-2.2 5.4-2.2-5.4-5.4-2.2 5.4-2.2z" fill="#C9A66B"/></svg>
+<svg class="orn" width="150" viewBox="0 0 230 120" fill="none" aria-hidden="true"><path d="M8 96C60 84 120 52 212 18" stroke="#CDB98F" stroke-width="1.4" stroke-linecap="round"/><path d="M19.8 93.0l9.8 7.8 M19.8 93.0l4.3 -11.8 M23.9 91.8l9.8 7.6 M23.9 91.8l4.1 -11.7 M27.9 90.6l9.8 7.4 M27.9 90.6l3.9 -11.6 M32.0 89.3l9.7 7.2 M32.0 89.3l3.7 -11.5 M36.2 88.0l9.7 7.0 M36.2 88.0l3.5 -11.4 M40.4 86.5l9.6 6.8 M40.4 86.5l3.4 -11.3 M44.6 85.1l9.6 6.7 M44.6 85.1l3.2 -11.2 M48.9 83.5l9.5 6.5 M48.9 83.5l3.1 -11.1 M53.2 81.9l9.4 6.4 M53.2 81.9l3.0 -11.0 M57.6 80.3l9.4 6.2 M57.6 80.3l2.9 -10.9 M62.1 78.6l9.3 6.1 M62.1 78.6l2.8 -10.8 M66.6 76.8l9.2 6.0 M66.6 76.8l2.7 -10.6 M71.1 75.0l9.1 5.8 M71.1 75.0l2.6 -10.5 M75.8 73.2l9.0 5.7 M75.8 73.2l2.5 -10.4 M80.5 71.2l8.9 5.6 M80.5 71.2l2.4 -10.2 M85.2 69.3l8.8 5.5 M85.2 69.3l2.4 -10.1 M90.1 67.3l8.7 5.4 M90.1 67.3l2.3 -10.0 M95.0 65.2l8.6 5.3 M95.0 65.2l2.3 -9.8 M100.0 63.2l8.4 5.2 M100.0 63.2l2.2 -9.7 M105.1 61.0l8.3 5.1 M105.1 61.0l2.2 -9.5 M110.2 58.9l8.2 5.1 M110.2 58.9l2.1 -9.4 M115.4 56.7l8.1 5.0 M115.4 56.7l2.1 -9.3 M120.7 54.5l8.0 4.9 M120.7 54.5l2.1 -9.1 M126.1 52.2l7.8 4.8 M126.1 52.2l2.0 -9.0 M131.6 49.9l7.7 4.8 M131.6 49.9l2.0 -8.8 M137.2 47.6l7.6 4.7 M137.2 47.6l2.0 -8.7 M142.9 45.2l7.4 4.6 M142.9 45.2l2.0 -8.5 M148.6 42.8l7.3 4.6 M148.6 42.8l2.0 -8.4 M154.5 40.4l7.2 4.5 M154.5 40.4l2.0 -8.2 M160.4 38.0l7.0 4.5 M160.4 38.0l1.9 -8.1 M166.5 35.6l6.9 4.4 M166.5 35.6l1.9 -7.9 M172.7 33.1l6.7 4.3 M172.7 33.1l1.9 -7.8 M179.0 30.6l6.6 4.3 M179.0 30.6l1.9 -7.6 M185.3 28.1l6.5 4.2 M185.3 28.1l1.9 -7.5 M191.8 25.6l6.3 4.2 M191.8 25.6l1.9 -7.3 M198.4 23.1l6.2 4.1 M198.4 23.1l1.9 -7.2 M205.2 20.5l6.1 4.1 M205.2 20.5l1.9 -7.0" stroke="#CDB98F" stroke-width="1" stroke-linecap="round" opacity=".85"/><circle cx="96" cy="78" r="4.2" fill="#C22F38"/><circle cx="105" cy="84" r="3.6" fill="#A3242D"/><circle cx="91" cy="87" r="3.2" fill="#C22F38"/><path d="M150 46l2.2 5.4 5.4 2.2-5.4 2.2-2.2 5.4-2.2-5.4-5.4-2.2 5.4-2.2z" fill="#C9A66B"/></svg>
 <p class="eyebrow">Feliz Natal</p>
 <h2>Dez anos de <em>brilho</em> ao seu lado</h2>
 <p>Obrigada por fazer parte da nossa história. Cada cliente que virou amiga e cada brinde dos nossos 10 anos deixaram este Natal ainda mais especial.</p>
@@ -499,7 +568,7 @@ footer p a{color:#9A8370}
 </section>
 
 <section class="det" id="loja">
-<svg class="ramo" width="220" viewBox="0 0 230 120" fill="none" aria-hidden="true"><path d="M8 96C60 84 120 52 212 18" stroke="#5E7A6C" stroke-width="1.4" stroke-linecap="round"/><path d="M19.8 93.0l9.8 7.8 M19.8 93.0l4.3 -11.8 M23.9 91.8l9.8 7.6 M23.9 91.8l4.1 -11.7 M27.9 90.6l9.8 7.4 M27.9 90.6l3.9 -11.6 M32.0 89.3l9.7 7.2 M32.0 89.3l3.7 -11.5 M36.2 88.0l9.7 7.0 M36.2 88.0l3.5 -11.4 M40.4 86.5l9.6 6.8 M40.4 86.5l3.4 -11.3 M44.6 85.1l9.6 6.7 M44.6 85.1l3.2 -11.2 M48.9 83.5l9.5 6.5 M48.9 83.5l3.1 -11.1 M53.2 81.9l9.4 6.4 M53.2 81.9l3.0 -11.0 M57.6 80.3l9.4 6.2 M57.6 80.3l2.9 -10.9 M62.1 78.6l9.3 6.1 M62.1 78.6l2.8 -10.8 M66.6 76.8l9.2 6.0 M66.6 76.8l2.7 -10.6 M71.1 75.0l9.1 5.8 M71.1 75.0l2.6 -10.5 M75.8 73.2l9.0 5.7 M75.8 73.2l2.5 -10.4 M80.5 71.2l8.9 5.6 M80.5 71.2l2.4 -10.2 M85.2 69.3l8.8 5.5 M85.2 69.3l2.4 -10.1 M90.1 67.3l8.7 5.4 M90.1 67.3l2.3 -10.0 M95.0 65.2l8.6 5.3 M95.0 65.2l2.3 -9.8 M100.0 63.2l8.4 5.2 M100.0 63.2l2.2 -9.7 M105.1 61.0l8.3 5.1 M105.1 61.0l2.2 -9.5 M110.2 58.9l8.2 5.1 M110.2 58.9l2.1 -9.4 M115.4 56.7l8.1 5.0 M115.4 56.7l2.1 -9.3 M120.7 54.5l8.0 4.9 M120.7 54.5l2.1 -9.1 M126.1 52.2l7.8 4.8 M126.1 52.2l2.0 -9.0 M131.6 49.9l7.7 4.8 M131.6 49.9l2.0 -8.8 M137.2 47.6l7.6 4.7 M137.2 47.6l2.0 -8.7 M142.9 45.2l7.4 4.6 M142.9 45.2l2.0 -8.5 M148.6 42.8l7.3 4.6 M148.6 42.8l2.0 -8.4 M154.5 40.4l7.2 4.5 M154.5 40.4l2.0 -8.2 M160.4 38.0l7.0 4.5 M160.4 38.0l1.9 -8.1 M166.5 35.6l6.9 4.4 M166.5 35.6l1.9 -7.9 M172.7 33.1l6.7 4.3 M172.7 33.1l1.9 -7.8 M179.0 30.6l6.6 4.3 M179.0 30.6l1.9 -7.6 M185.3 28.1l6.5 4.2 M185.3 28.1l1.9 -7.5 M191.8 25.6l6.3 4.2 M191.8 25.6l1.9 -7.3 M198.4 23.1l6.2 4.1 M198.4 23.1l1.9 -7.2 M205.2 20.5l6.1 4.1 M205.2 20.5l1.9 -7.0" stroke="#5E7A6C" stroke-width="1" stroke-linecap="round" opacity=".85"/><circle cx="96" cy="78" r="4.2" fill="#7A2E38"/><circle cx="105" cy="84" r="3.6" fill="#8E3A44"/><circle cx="91" cy="87" r="3.2" fill="#7A2E38"/><path d="M150 46l2.2 5.4 5.4 2.2-5.4 2.2-2.2 5.4-2.2-5.4-5.4-2.2 5.4-2.2z" fill="#C9A66B"/></svg>
+<svg class="ramo" width="220" viewBox="0 0 230 120" fill="none" aria-hidden="true"><path d="M8 96C60 84 120 52 212 18" stroke="#CDB98F" stroke-width="1.4" stroke-linecap="round"/><path d="M19.8 93.0l9.8 7.8 M19.8 93.0l4.3 -11.8 M23.9 91.8l9.8 7.6 M23.9 91.8l4.1 -11.7 M27.9 90.6l9.8 7.4 M27.9 90.6l3.9 -11.6 M32.0 89.3l9.7 7.2 M32.0 89.3l3.7 -11.5 M36.2 88.0l9.7 7.0 M36.2 88.0l3.5 -11.4 M40.4 86.5l9.6 6.8 M40.4 86.5l3.4 -11.3 M44.6 85.1l9.6 6.7 M44.6 85.1l3.2 -11.2 M48.9 83.5l9.5 6.5 M48.9 83.5l3.1 -11.1 M53.2 81.9l9.4 6.4 M53.2 81.9l3.0 -11.0 M57.6 80.3l9.4 6.2 M57.6 80.3l2.9 -10.9 M62.1 78.6l9.3 6.1 M62.1 78.6l2.8 -10.8 M66.6 76.8l9.2 6.0 M66.6 76.8l2.7 -10.6 M71.1 75.0l9.1 5.8 M71.1 75.0l2.6 -10.5 M75.8 73.2l9.0 5.7 M75.8 73.2l2.5 -10.4 M80.5 71.2l8.9 5.6 M80.5 71.2l2.4 -10.2 M85.2 69.3l8.8 5.5 M85.2 69.3l2.4 -10.1 M90.1 67.3l8.7 5.4 M90.1 67.3l2.3 -10.0 M95.0 65.2l8.6 5.3 M95.0 65.2l2.3 -9.8 M100.0 63.2l8.4 5.2 M100.0 63.2l2.2 -9.7 M105.1 61.0l8.3 5.1 M105.1 61.0l2.2 -9.5 M110.2 58.9l8.2 5.1 M110.2 58.9l2.1 -9.4 M115.4 56.7l8.1 5.0 M115.4 56.7l2.1 -9.3 M120.7 54.5l8.0 4.9 M120.7 54.5l2.1 -9.1 M126.1 52.2l7.8 4.8 M126.1 52.2l2.0 -9.0 M131.6 49.9l7.7 4.8 M131.6 49.9l2.0 -8.8 M137.2 47.6l7.6 4.7 M137.2 47.6l2.0 -8.7 M142.9 45.2l7.4 4.6 M142.9 45.2l2.0 -8.5 M148.6 42.8l7.3 4.6 M148.6 42.8l2.0 -8.4 M154.5 40.4l7.2 4.5 M154.5 40.4l2.0 -8.2 M160.4 38.0l7.0 4.5 M160.4 38.0l1.9 -8.1 M166.5 35.6l6.9 4.4 M166.5 35.6l1.9 -7.9 M172.7 33.1l6.7 4.3 M172.7 33.1l1.9 -7.8 M179.0 30.6l6.6 4.3 M179.0 30.6l1.9 -7.6 M185.3 28.1l6.5 4.2 M185.3 28.1l1.9 -7.5 M191.8 25.6l6.3 4.2 M191.8 25.6l1.9 -7.3 M198.4 23.1l6.2 4.1 M198.4 23.1l1.9 -7.2 M205.2 20.5l6.1 4.1 M205.2 20.5l1.9 -7.0" stroke="#CDB98F" stroke-width="1" stroke-linecap="round" opacity=".85"/><circle cx="96" cy="78" r="4.2" fill="#C22F38"/><circle cx="105" cy="84" r="3.6" fill="#A3242D"/><circle cx="91" cy="87" r="3.2" fill="#C22F38"/><path d="M150 46l2.2 5.4 5.4 2.2-5.4 2.2-2.2 5.4-2.2-5.4-5.4-2.2 5.4-2.2z" fill="#C9A66B"/></svg>
 <div class="wrap">
 <p class="eyebrow" style="text-align:center">Visite a Amiz</p>
 <h2 class="script">Te esperamos na loja</h2>
@@ -531,7 +600,7 @@ footer p a{color:#9A8370}
 
 <footer>
 <div class="wrap">
-<img src="img/10anos/logo-10anos.png" alt="Amiz 10 Anos">
+<img src="img/10anos/logo-natal.png" alt="Amiz 10 Anos">
 <div class="links">
 <a href="https://www.instagram.com/amiz.oficial" target="_blank" rel="noopener">@amiz.oficial</a>
 <a data-direct href="https://wa.me/5531986718892" target="_blank" rel="noopener">Vendedora Gi (31) 98671-8892</a>
@@ -617,6 +686,68 @@ footer p a{color:#9A8370}
   document.addEventListener('keydown',function(e){if(!lb.classList.contains('on'))return;if(e.key==='Escape')close();else if(e.key==='ArrowLeft')go(-1);else if(e.key==='ArrowRight')go(1)});
   im.addEventListener('touchstart',function(e){x0=e.touches.length===1?e.touches[0].clientX:null},{passive:true});
   im.addEventListener('touchend',function(e){if(x0===null)return;var dx=e.changedTouches[0].clientX-x0;x0=null;if(Math.abs(dx)>40)go(dx<0?1:-1)});
+})();
+</script>
+<script>
+/* neve suave no topo */
+(function(){
+  var c=document.getElementById('neve');if(!c||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  var x=c.getContext('2d'),f=[],w,h,dpr=Math.min(devicePixelRatio||1,2),vis=true;
+  function rs(){w=c.offsetWidth;h=c.offsetHeight;c.width=w*dpr;c.height=h*dpr;x.setTransform(dpr,0,0,dpr,0,0)}
+  rs();addEventListener('resize',rs);
+  var n=Math.round(Math.min(70,w/18));
+  for(var i=0;i<n;i++)f.push({x:Math.random()*w,y:Math.random()*h,r:.6+Math.random()*1.8,v:.15+Math.random()*.45,d:Math.random()*6.28,o:.25+Math.random()*.45});
+  new IntersectionObserver(function(e){vis=e[0].isIntersecting}).observe(c);
+  (function loop(){
+    if(vis){x.clearRect(0,0,w,h);for(var i=0;i<f.length;i++){var p=f[i];p.y+=p.v;p.d+=.01;p.x+=Math.sin(p.d)*.3;if(p.y>h+4){p.y=-4;p.x=Math.random()*w}
+      x.beginPath();x.arc(p.x,p.y,p.r,0,6.283);x.fillStyle='rgba(246,238,224,'+p.o+')';x.fill()}}
+    requestAnimationFrame(loop)})();
+})();
+/* música: "Noite Feliz" (domínio público) tocada como caixinha de música */
+(function(){
+  var bt=document.getElementById('musica'),tx=bt.querySelector('.tx'),ctx=null,out,tocando=false,timer=null,prox=0,idx=0,BEAT=.56;
+  var N={C3:130.81,D3:146.83,E3:164.81,F3:174.61,G3:196,A3:220,B3:246.94,C4:261.63,D4:293.66,E4:329.63,F4:349.23,G4:392,A4:440,B4:493.88,C5:523.25,D5:587.33,E5:659.25,F5:698.46};
+  var MEL=[['G4',1.5],['A4',.5],['G4',1],['E4',3],['G4',1.5],['A4',.5],['G4',1],['E4',3],['D5',2],['D5',1],['B4',3],['C5',2],['C5',1],['G4',3],
+    ['A4',2],['A4',1],['C5',1.5],['B4',.5],['A4',1],['G4',1.5],['A4',.5],['G4',1],['E4',3],['A4',2],['A4',1],['C5',1.5],['B4',.5],['A4',1],['G4',1.5],['A4',.5],['G4',1],['E4',3],
+    ['D5',2],['D5',1],['F5',1.5],['D5',.5],['B4',1],['C5',3],['E5',3],['C5',1],['G4',1],['E4',1],['G4',1.5],['F4',.5],['D4',1],['C4',3],[null,3]];
+  var BAIXO=['C','C','C','C','G','G','C','C','F','F','C','C','F','F','C','C','G','G','C','C','C','G','C','C'];
+  var ARP={C:['C3','G3','E4'],G:['G3','D4','B3'],F:['F3','C4','A3']};
+  var ev=[],t=0;MEL.forEach(function(m){if(m[0])ev.push([t,m[0],.2,2.2]);t+=m[1]});
+  BAIXO.forEach(function(c,i){ARP[c].forEach(function(n,j){ev.push([i*3+j,n,j?.06:.09,1.6])})});
+  ev.sort(function(a,b){return a[0]-b[0]});var TOTAL=t;
+  function sino(f,quando,vol,dur){
+    [[1,1],[2,.32],[3,.1],[4.2,.05]].forEach(function(p){
+      var o=ctx.createOscillator(),g=ctx.createGain();o.type='sine';o.frequency.value=f*p[0];
+      g.gain.setValueAtTime(0,quando);g.gain.linearRampToValueAtTime(vol*p[1],quando+.008);g.gain.exponentialRampToValueAtTime(.0001,quando+dur/(p[0]>1?p[0]*.7:1));
+      o.connect(g);g.connect(out);o.start(quando);o.stop(quando+dur+.1)});
+  }
+  function agenda(){
+    while(prox<ctx.currentTime+.6){
+      var e=ev[idx],base=prox;
+      sino(N[e[1]],ctx.currentTime>base?ctx.currentTime+.01:base,e[2],e[3]);
+      idx++;if(idx>=ev.length){idx=0;inicio+=TOTAL*BEAT+1.2}
+      prox=inicio+ev[idx][0]*BEAT;
+    }
+  }
+  var inicio=0;
+  function monta(){
+    ctx=new (window.AudioContext||window.webkitAudioContext)();
+    var mestre=ctx.createGain();mestre.gain.value=.5;mestre.connect(ctx.destination);
+    var rev=ctx.createConvolver(),len=ctx.sampleRate*2.6,ir=ctx.createBuffer(2,len,ctx.sampleRate);
+    for(var ch=0;ch<2;ch++){var d=ir.getChannelData(ch);for(var i=0;i<len;i++)d[i]=(Math.random()*2-1)*Math.pow(1-i/len,3.2)}
+    rev.buffer=ir;var molhado=ctx.createGain();molhado.gain.value=.38;rev.connect(molhado);molhado.connect(mestre);
+    out=ctx.createGain();out.gain.value=.55;out.connect(mestre);out.connect(rev);
+    inicio=ctx.currentTime+.15;idx=0;prox=inicio;
+  }
+  function liga(){if(!ctx)monta();ctx.resume();if(!timer)timer=setInterval(agenda,120);agenda();tocando=true;bt.classList.add('on');bt.setAttribute('aria-pressed','true');bt.setAttribute('aria-label','Pausar música de Natal');tx.textContent='Pausar música'}
+  function desliga(){tocando=false;if(ctx)ctx.suspend();bt.classList.remove('on');bt.setAttribute('aria-pressed','false');bt.setAttribute('aria-label','Tocar música de Natal');tx.textContent='Música de Natal'}
+  var manual=false;
+  bt.addEventListener('click',function(){manual=true;if(tocando){desliga();try{localStorage.setItem('amizMusica','off')}catch(e){}}else{liga();try{localStorage.removeItem('amizMusica')}catch(e){}}});
+  var off=false;try{off=localStorage.getItem('amizMusica')==='off'}catch(e){}
+  function primeiro(e){if(e.target.closest&&e.target.closest('#musica'))return;tira();if(!off&&!manual&&!tocando)liga()}
+  function tira(){['pointerdown','keydown','touchstart'].forEach(function(n){removeEventListener(n,primeiro,true)})}
+  if(!off)['pointerdown','keydown','touchstart'].forEach(function(n){addEventListener(n,primeiro,true)});
+  document.addEventListener('visibilitychange',function(){if(!ctx)return;if(document.hidden)ctx.suspend();else if(tocando)ctx.resume()});
 })();
 </script>
 </body>
