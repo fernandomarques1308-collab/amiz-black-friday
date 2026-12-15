@@ -269,7 +269,17 @@ footer p,footer p a{color:var(--marrom2)}
 #vd .bx{background:#1A3F31;color:var(--marrom)}
 #lb .cap a{background:var(--vermelho);color:#FBF3E6}
 section{position:relative}
-.vit::before,.col::before,.convite::before,.gal::before{content:"";position:absolute;left:50%;top:-1px;transform:translateX(-50%);width:min(320px,60%);height:2px;background:linear-gradient(90deg,transparent,var(--vermelho),transparent)}
+.vit::before,.col::before,.convite::before,.eq::before{content:"";position:absolute;left:50%;top:-1px;transform:translateX(-50%);width:min(320px,60%);height:2px;background:linear-gradient(90deg,transparent,var(--vermelho),transparent)}
+
+/* equipe */
+.eq{background:var(--creme);border-top:1px solid var(--linha)}
+.eq .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center;padding-top:84px;padding-bottom:84px}
+.eq-foto{margin:0;border-radius:220px 220px 16px 16px;overflow:hidden;aspect-ratio:3/4;box-shadow:0 30px 60px -20px rgba(0,0,0,.55);outline:1px solid rgba(212,180,122,.35);outline-offset:8px}
+.eq-foto img{width:100%;height:100%;object-fit:cover;object-position:center 45%}
+.eq-txt h2{margin:8px 0 18px;font-size:clamp(46px,5.6vw,70px);line-height:1;color:var(--marrom)}
+.eq-txt p:not(.eyebrow){margin:0 0 14px;font-size:17px;color:var(--marrom2);max-width:520px}
+.eq-txt .ctas{margin-top:26px}
+@media(max-width:860px){.eq .wrap{grid-template-columns:1fr;gap:34px;text-align:center}.eq-foto{max-width:420px;margin:0 auto;width:100%}.eq-txt p:not(.eyebrow){margin-left:auto;margin-right:auto}.eq-txt .ctas{justify-content:center}.eq-txt .ctas .btn{flex:1 1 220px}}
 /* bolas penduradas */
 .bolas{position:absolute;top:0;right:3%;z-index:3;pointer-events:none;width:170px;height:auto}
 .bolas .b{transform-origin:50% 0;animation:balanca 5s ease-in-out infinite}
@@ -303,7 +313,7 @@ section{position:relative}
 <nav aria-label="Seções">
 <a href="#vitrines">Vitrines</a>
 <a href="#colecao">Coleção</a>
-<a href="#fotos">Fotos</a>
+<a href="#equipe">Equipe</a>
 <a href="#loja">A loja</a>
 </nav>
 <div class="hd-acoes">
@@ -555,15 +565,18 @@ section{position:relative}
 </div>
 </section>
 
-<section class="gal" id="fotos">
+<section class="eq" id="equipe">
 <div class="wrap">
-<div class="gal-head">
-<p class="eyebrow">10 anos de Amiz</p>
-<h2 class="script">Obrigada por brindar com a gente</h2>
+<figure class="eq-foto"><img src="img/10anos/equipe-natal.jpg" alt="Equipe Amiz reunida na loja decorada para o Natal" loading="lazy"></figure>
+<div class="eq-txt">
+<p class="eyebrow">Equipe Amiz</p>
+<h2 class="script">Prontas para te receber</h2>
+<p>A loja está decorada e a nossa equipe está preparada para receber você nas compras de Natal, com todo o carinho de sempre.</p>
+<p>Ajudamos a escolher o presente certo para cada pessoa especial: do mimo delicado à peça que brilha.</p>
+<div class="ctas">
+<a class="btn btn-main" href="#loja">Venha nos visitar</a>
+<a class="btn btn-line" href="https://wa.me/5531986718892?text=Ol%C3%A1%2C%20Amiz%21%20Quero%20ajuda%20para%20escolher%20um%20presente%20de%20Natal." target="_blank" rel="noopener">Falar no WhatsApp</a>
 </div>
-<div class="gal-grid">
-<figure class="mid"><img src="img/10anos/maos-lustre.jpg" alt="As sócias da Amiz na loja, mostrando as duas mãos abertas: 10 anos" loading="lazy"></figure>
-<figure><img src="img/10anos/maos-loja.jpg" alt="Sócias da Amiz com as mãos abertas dentro da loja" loading="lazy"></figure>
 </div>
 </div>
 </section>
