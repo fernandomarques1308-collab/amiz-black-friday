@@ -280,6 +280,18 @@ section{position:relative}
 .eq-txt p:not(.eyebrow){margin:0 0 14px;font-size:17px;color:var(--marrom2);max-width:520px}
 .eq-txt .ctas{margin-top:26px}
 @media(max-width:860px){.eq .wrap{grid-template-columns:1fr;gap:34px;text-align:center}.eq-foto{max-width:420px;margin:0 auto;width:100%}.eq-txt p:not(.eyebrow){margin-left:auto;margin-right:auto}.eq-txt .ctas{justify-content:center}.eq-txt .ctas .btn{flex:1 1 220px}}
+
+/* sacola */
+.sac{background:var(--verde);border-top:1px solid var(--linha);overflow:hidden}
+.sac .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;padding-top:84px;padding-bottom:84px}
+.sac-ic{display:block;margin-bottom:14px}
+.sac h2{margin:10px 0 18px;font:500 clamp(34px,4.2vw,50px)/1.12 'Cormorant Garamond', Georgia, serif;color:var(--marrom)}
+.sac h2 em{font-family:'Great Vibes', cursive;font-style:normal;font-weight:400;color:var(--ouro);font-size:1.3em;white-space:nowrap}
+.sac-txt p:not(.eyebrow){margin:0 0 14px;font-size:17px;color:var(--marrom2);max-width:520px}
+.sac-txt .ctas{margin-top:26px}
+.sac-foto{margin:0;position:relative;border-radius:16px;overflow:hidden;aspect-ratio:4/3;box-shadow:0 30px 60px -20px rgba(0,0,0,.6);outline:1px solid rgba(212,180,122,.35);outline-offset:8px;transform:rotate(1.2deg)}
+.sac-foto img{width:100%;height:100%;object-fit:cover}
+@media(max-width:860px){.sac .wrap{grid-template-columns:1fr;gap:38px;text-align:center}.sac-ic{margin:0 auto 14px}.sac-txt p:not(.eyebrow){margin-left:auto;margin-right:auto}.sac-txt .ctas{justify-content:center}.sac-txt .ctas .btn{flex:1 1 220px}.sac-foto{order:-1;transform:none;max-width:520px;margin:0 auto;width:100%}}
 /* bolas penduradas */
 .bolas{position:absolute;top:0;right:3%;z-index:3;pointer-events:none;width:170px;height:auto}
 .bolas .b{transform-origin:50% 0;animation:balanca 5s ease-in-out infinite}
@@ -358,7 +370,7 @@ section{position:relative}
 </div>
 </section>
 
-<!--COLECAO-->
+<!--VIT-->
 <section class="vit" id="vitrines">
 <div class="wrap">
 <div class="col-head">
@@ -410,7 +422,22 @@ section{position:relative}
 </div>
 </div>
 </section>
+<!--/VIT-->
+<section class="sac" id="sacola">
+<div class="wrap">
+<div class="sac-txt">
+<svg class="sac-ic" width="46" height="46" viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M17 16v-3a7 7 0 0 1 14 0v3" stroke="#D4B47A" stroke-width="1.6" stroke-linecap="round"/><path d="M10 16h28l-2.2 26H12.2z" fill="#B3242E" stroke="#D4B47A" stroke-width="1.2"/><path d="M24 26l1.4 3 3.2.4-2.4 2.2.6 3.2-2.8-1.6-2.8 1.6.6-3.2-2.4-2.2 3.2-.4z" fill="#F3D9A4"/></svg>
+<p class="eyebrow">Tradição de Natal</p>
+<h2>Na sua árvore de Natal não pode faltar uma <em>sacola Amiz</em></h2>
+<p>Todo ano a gente ouve a mesma coisa: debaixo da árvore sempre tem uma sacola Amiz. E a gente adora fazer parte desse momento com você.</p>
+<p>Neste Natal, garanta a sua. Escolha o presente nas vitrines e deixe a sacola Amiz brilhar entre os presentes.</p>
+<div class="ctas"><a class="btn btn-main" href="#vitrines">Escolher meu presente</a></div>
+</div>
+<figure class="sac-foto"><img src="img/10anos/sacola-amiz.jpg" alt="Izabella e Amanda segurando sacolas da Amiz ao lado da árvore de Natal" loading="lazy"></figure>
+</div>
+</section>
 
+<!--COLECAO-->
 <section class="col" id="colecao">
 <div class="wrap">
 <div class="col-head">
